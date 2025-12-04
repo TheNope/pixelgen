@@ -1,0 +1,17 @@
+{
+  "name": "white_concrete",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "white_concrete.png",
+      "color": "#cfd5d6",
+      "entropy": 3.2398086626348332,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "white_wool",
+  "difficulty": "easy",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "white_wool.png",
+      "color": "#e9ecec",
+      "entropy": 6.409051922543086,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

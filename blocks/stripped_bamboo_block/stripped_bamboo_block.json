@@ -1,0 +1,29 @@
+{
+  "name": "stripped_bamboo_block",
+  "difficulty": "easy",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "stripped_bamboo_block.png",
+      "color": "#c1ad50",
+      "entropy": 4.761971284389785,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    },
+    {
+      "filename": "stripped_bamboo_block_top.png",
+      "color": "#b29e48",
+      "entropy": 4.207199356734454,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

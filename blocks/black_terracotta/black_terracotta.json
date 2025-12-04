@@ -1,0 +1,17 @@
+{
+  "name": "black_terracotta",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "black_terracotta.png",
+      "color": "#251610",
+      "entropy": 3.4997255154575653,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

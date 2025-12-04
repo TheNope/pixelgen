@@ -1,0 +1,19 @@
+{
+  "name": "cyan_wool",
+  "difficulty": "easy",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "cyan_wool.png",
+      "color": "#158991",
+      "entropy": 4.795537667167697,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

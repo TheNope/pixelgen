@@ -1,0 +1,17 @@
+{
+  "name": "lime_terracotta",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "lime_terracotta.png",
+      "color": "#677534",
+      "entropy": 4.359599327738659,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "blue_terracotta",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "blue_terracotta.png",
+      "color": "#4a3b5b",
+      "entropy": 3.8671532696039854,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

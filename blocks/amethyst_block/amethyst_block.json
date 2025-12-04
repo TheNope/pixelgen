@@ -1,0 +1,17 @@
+{
+  "name": "amethyst_block",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "amethyst_block.png",
+      "color": "#8561bf",
+      "entropy": 4.112053051996011,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

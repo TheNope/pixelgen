@@ -1,0 +1,19 @@
+{
+  "name": "horn_coral_block",
+  "difficulty": "easy",
+  "categories": [
+    "coral"
+  ],
+  "textures": [
+    {
+      "filename": "horn_coral_block.png",
+      "color": "#d8c742",
+      "entropy": 4.004680769409476,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

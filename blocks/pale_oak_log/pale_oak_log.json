@@ -1,0 +1,29 @@
+{
+  "name": "pale_oak_log",
+  "difficulty": "easy",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "pale_oak_log.png",
+      "color": "#574d4b",
+      "entropy": 3.851579704132887,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    },
+    {
+      "filename": "pale_oak_log_top.png",
+      "color": "#c6bdbb",
+      "entropy": 4.492708707102507,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

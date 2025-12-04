@@ -1,0 +1,17 @@
+{
+  "name": "green_concrete",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "green_concrete.png",
+      "color": "#495b24",
+      "entropy": 2.853697888212458,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "jungle_log",
+  "difficulty": "easy",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "jungle_log.png",
+      "color": "#554319",
+      "entropy": 4.240604852536681,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    },
+    {
+      "filename": "jungle_log_top.png",
+      "color": "#956d46",
+      "entropy": 4.402285954127804,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

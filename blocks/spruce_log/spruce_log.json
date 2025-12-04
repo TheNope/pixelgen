@@ -1,0 +1,29 @@
+{
+  "name": "spruce_log",
+  "difficulty": "easy",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "spruce_log.png",
+      "color": "#3a2510",
+      "entropy": 3.7671734552500347,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    },
+    {
+      "filename": "spruce_log_top.png",
+      "color": "#6c502e",
+      "entropy": 4.179663553056991,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

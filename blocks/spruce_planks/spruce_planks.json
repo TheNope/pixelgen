@@ -1,0 +1,19 @@
+{
+  "name": "spruce_planks",
+  "difficulty": "easy",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "spruce_planks.png",
+      "color": "#725430",
+      "entropy": 4.235703204821523,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

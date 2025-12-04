@@ -1,0 +1,17 @@
+{
+  "name": "red_concrete",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "red_concrete.png",
+      "color": "#8e2020",
+      "entropy": 3.2045187065584693,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

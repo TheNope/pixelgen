@@ -1,0 +1,19 @@
+{
+  "name": "acacia_planks",
+  "difficulty": "easy",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "acacia_planks.png",
+      "color": "#a85a32",
+      "entropy": 4.3040431763323,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

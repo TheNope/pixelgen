@@ -1,0 +1,27 @@
+{
+  "name": "stripped_warped_stem",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "stripped_warped_stem.png",
+      "color": "#399693",
+      "entropy": 3.9925563213448076,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    },
+    {
+      "filename": "stripped_warped_stem_top.png",
+      "color": "#34807c",
+      "entropy": 4.192269882546492,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

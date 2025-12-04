@@ -1,0 +1,17 @@
+{
+  "name": "waxed_exposed_cut_copper",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "waxed_exposed_cut_copper.png",
+      "color": "#9a7965",
+      "entropy": 4.4040042686339955,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

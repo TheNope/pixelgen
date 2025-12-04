@@ -1,0 +1,29 @@
+{
+  "name": "stripped_birch_log",
+  "difficulty": "easy",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "stripped_birch_log.png",
+      "color": "#c4b076",
+      "entropy": 5.628422325167788,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    },
+    {
+      "filename": "stripped_birch_log_top.png",
+      "color": "#bfab74",
+      "entropy": 4.20310019734295,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

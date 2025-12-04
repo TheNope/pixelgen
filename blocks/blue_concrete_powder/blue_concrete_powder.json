@@ -1,0 +1,19 @@
+{
+  "name": "blue_concrete_powder",
+  "difficulty": "easy",
+  "categories": [
+    "gravity"
+  ],
+  "textures": [
+    {
+      "filename": "blue_concrete_powder.png",
+      "color": "#4649a6",
+      "entropy": 5.896067764985582,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "blue_wool",
+  "difficulty": "easy",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "blue_wool.png",
+      "color": "#35399d",
+      "entropy": 5.861183125997608,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

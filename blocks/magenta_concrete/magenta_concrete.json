@@ -1,0 +1,17 @@
+{
+  "name": "magenta_concrete",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "magenta_concrete.png",
+      "color": "#a9309f",
+      "entropy": 3.3606051706208406,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

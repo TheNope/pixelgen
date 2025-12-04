@@ -1,0 +1,19 @@
+{
+  "name": "pink_wool",
+  "difficulty": "easy",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "pink_wool.png",
+      "color": "#ed8dac",
+      "entropy": 6.012077525363157,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

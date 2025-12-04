@@ -1,0 +1,17 @@
+{
+  "name": "stone_bricks",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "stone_bricks.png",
+      "color": "#7a797a",
+      "entropy": 4.318920957204286,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

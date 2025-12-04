@@ -1,0 +1,17 @@
+{
+  "name": "waxed_weathered_copper",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "waxed_weathered_copper.png",
+      "color": "#6c996e",
+      "entropy": 4.271568274294189,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

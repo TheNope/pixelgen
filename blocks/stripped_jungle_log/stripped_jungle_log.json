@@ -1,0 +1,29 @@
+{
+  "name": "stripped_jungle_log",
+  "difficulty": "easy",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "stripped_jungle_log.png",
+      "color": "#ab8454",
+      "entropy": 4.1752739133699555,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    },
+    {
+      "filename": "stripped_jungle_log_top.png",
+      "color": "#a57a51",
+      "entropy": 4.187116418986968,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "birch_planks",
+  "difficulty": "easy",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "birch_planks.png",
+      "color": "#c0af79",
+      "entropy": 4.1926132490618375,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

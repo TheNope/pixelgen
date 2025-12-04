@@ -1,0 +1,19 @@
+{
+  "name": "purple_wool",
+  "difficulty": "easy",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "purple_wool.png",
+      "color": "#792aac",
+      "entropy": 6.148700286332528,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "purple_concrete",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "purple_concrete.png",
+      "color": "#641f9c",
+      "entropy": 2.961789646889632,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

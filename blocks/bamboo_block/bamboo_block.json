@@ -1,0 +1,29 @@
+{
+  "name": "bamboo_block",
+  "difficulty": "easy",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "bamboo_block.png",
+      "color": "#7f9039",
+      "entropy": 4.891683752656774,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    },
+    {
+      "filename": "bamboo_block_top.png",
+      "color": "#8b8d3e",
+      "entropy": 4.227331953613789,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

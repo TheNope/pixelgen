@@ -1,0 +1,17 @@
+{
+  "name": "redstone_block",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "redstone_block.png",
+      "color": "#af1805",
+      "entropy": 3.278662397204873,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

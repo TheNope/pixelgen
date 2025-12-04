@@ -1,0 +1,17 @@
+{
+  "name": "granite",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "granite.png",
+      "color": "#956755",
+      "entropy": 4.129472774587314,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

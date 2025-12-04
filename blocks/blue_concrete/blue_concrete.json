@@ -1,0 +1,17 @@
+{
+  "name": "blue_concrete",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "blue_concrete.png",
+      "color": "#2c2e8f",
+      "entropy": 2.8432280357544473,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "stone",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "stone.png",
+      "color": "#7d7d7d",
+      "entropy": 3.3331515511136502,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

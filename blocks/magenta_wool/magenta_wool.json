@@ -1,0 +1,19 @@
+{
+  "name": "magenta_wool",
+  "difficulty": "easy",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "magenta_wool.png",
+      "color": "#bd44b3",
+      "entropy": 6.4656229415114135,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

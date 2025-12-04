@@ -1,0 +1,19 @@
+{
+  "name": "orange_concrete_powder",
+  "difficulty": "easy",
+  "categories": [
+    "gravity"
+  ],
+  "textures": [
+    {
+      "filename": "orange_concrete_powder.png",
+      "color": "#e3831f",
+      "entropy": 6.305528401468725,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

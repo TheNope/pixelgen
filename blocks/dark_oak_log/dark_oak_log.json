@@ -1,0 +1,29 @@
+{
+  "name": "dark_oak_log",
+  "difficulty": "easy",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "dark_oak_log.png",
+      "color": "#3c2e1a",
+      "entropy": 3.8353282241837663,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    },
+    {
+      "filename": "dark_oak_log_top.png",
+      "color": "#432d16",
+      "entropy": 4.449890668816125,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

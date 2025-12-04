@@ -1,0 +1,17 @@
+{
+  "name": "cobblestone",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "cobblestone.png",
+      "color": "#7f7f7f",
+      "entropy": 3.96424918406973,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

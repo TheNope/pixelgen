@@ -1,0 +1,17 @@
+{
+  "name": "gray_concrete",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "gray_concrete.png",
+      "color": "#36393d",
+      "entropy": 2.701876987879425,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "dead_tube_coral_block",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "dead_tube_coral_block.png",
+      "color": "#827b77",
+      "entropy": 3.8698886613366064,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

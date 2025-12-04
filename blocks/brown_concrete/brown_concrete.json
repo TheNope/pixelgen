@@ -1,0 +1,17 @@
+{
+  "name": "brown_concrete",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "brown_concrete.png",
+      "color": "#603b1f",
+      "entropy": 2.8312804791582087,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

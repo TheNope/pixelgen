@@ -1,0 +1,27 @@
+{
+  "name": "crimson_stem",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "crimson_stem.png",
+      "color": "#5d1a1e",
+      "entropy": 4.227172288957634,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    },
+    {
+      "filename": "crimson_stem_top.png",
+      "color": "#703146",
+      "entropy": 4.501629153991753,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "pink_concrete",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "pink_concrete.png",
+      "color": "#d5658e",
+      "entropy": 3.25021318794755,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "yellow_concrete_powder",
+  "difficulty": "easy",
+  "categories": [
+    "gravity"
+  ],
+  "textures": [
+    {
+      "filename": "yellow_concrete_powder.png",
+      "color": "#e8c736",
+      "entropy": 6.257710067886959,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

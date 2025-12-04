@@ -1,0 +1,17 @@
+{
+  "name": "waxed_oxidized_cut_copper",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "waxed_oxidized_cut_copper.png",
+      "color": "#4f997e",
+      "entropy": 4.478118752411066,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

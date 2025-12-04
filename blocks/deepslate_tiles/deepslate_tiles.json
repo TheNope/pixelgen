@@ -1,0 +1,17 @@
+{
+  "name": "deepslate_tiles",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "deepslate_tiles.png",
+      "color": "#363637",
+      "entropy": 4.035092599606047,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

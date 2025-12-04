@@ -1,0 +1,17 @@
+{
+  "name": "cyan_concrete",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "cyan_concrete.png",
+      "color": "#157788",
+      "entropy": 2.984020392711855,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

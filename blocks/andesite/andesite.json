@@ -1,0 +1,17 @@
+{
+  "name": "andesite",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "andesite.png",
+      "color": "#888888",
+      "entropy": 3.8794376556793986,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

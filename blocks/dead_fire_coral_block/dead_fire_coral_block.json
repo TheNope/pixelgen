@@ -1,0 +1,17 @@
+{
+  "name": "dead_fire_coral_block",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "dead_fire_coral_block.png",
+      "color": "#837b77",
+      "entropy": 3.738419448131799,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

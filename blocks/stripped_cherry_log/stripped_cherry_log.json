@@ -1,0 +1,29 @@
+{
+  "name": "stripped_cherry_log",
+  "difficulty": "easy",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "stripped_cherry_log.png",
+      "color": "#d79194",
+      "entropy": 3.9696852339361524,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    },
+    {
+      "filename": "stripped_cherry_log_top.png",
+      "color": "#dda49d",
+      "entropy": 4.283182754978937,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

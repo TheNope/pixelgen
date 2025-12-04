@@ -1,0 +1,17 @@
+{
+  "name": "nether_wart_block",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "nether_wart_block.png",
+      "color": "#720202",
+      "entropy": 2.7313945348588873,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

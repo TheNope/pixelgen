@@ -1,0 +1,17 @@
+{
+  "name": "polished_andesite",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "polished_andesite.png",
+      "color": "#848685",
+      "entropy": 4.249584407356487,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

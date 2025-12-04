@@ -1,0 +1,17 @@
+{
+  "name": "nether_bricks",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "nether_bricks.png",
+      "color": "#2c151a",
+      "entropy": 4.051013033063186,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

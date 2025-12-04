@@ -1,0 +1,29 @@
+{
+  "name": "acacia_log",
+  "difficulty": "easy",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "acacia_log.png",
+      "color": "#676056",
+      "entropy": 3.8353282241837663,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    },
+    {
+      "filename": "acacia_log_top.png",
+      "color": "#965837",
+      "entropy": 4.50754092650142,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

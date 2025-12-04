@@ -1,0 +1,17 @@
+{
+  "name": "waxed_exposed_chiseled_copper",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "waxed_exposed_chiseled_copper.png",
+      "color": "#9a7764",
+      "entropy": 4.291254492034764,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

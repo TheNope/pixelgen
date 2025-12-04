@@ -1,0 +1,17 @@
+{
+  "name": "orange_concrete",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "orange_concrete.png",
+      "color": "#e06100",
+      "entropy": 3.1951764607008672,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

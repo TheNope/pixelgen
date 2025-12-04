@@ -1,0 +1,19 @@
+{
+  "name": "pink_concrete_powder",
+  "difficulty": "easy",
+  "categories": [
+    "gravity"
+  ],
+  "textures": [
+    {
+      "filename": "pink_concrete_powder.png",
+      "color": "#e499b5",
+      "entropy": 6.797581593273613,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

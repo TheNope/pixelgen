@@ -1,0 +1,17 @@
+{
+  "name": "polished_diorite",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "polished_diorite.png",
+      "color": "#c0c1c2",
+      "entropy": 4.23939991080344,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

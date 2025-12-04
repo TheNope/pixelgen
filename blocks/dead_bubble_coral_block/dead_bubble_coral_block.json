@@ -1,0 +1,17 @@
+{
+  "name": "dead_bubble_coral_block",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "dead_bubble_coral_block.png",
+      "color": "#837b77",
+      "entropy": 3.8066493686596217,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

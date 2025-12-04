@@ -1,0 +1,19 @@
+{
+  "name": "red_wool",
+  "difficulty": "easy",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "red_wool.png",
+      "color": "#a02722",
+      "entropy": 5.288445573262222,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

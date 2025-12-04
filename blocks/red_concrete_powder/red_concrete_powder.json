@@ -1,0 +1,19 @@
+{
+  "name": "red_concrete_powder",
+  "difficulty": "easy",
+  "categories": [
+    "gravity"
+  ],
+  "textures": [
+    {
+      "filename": "red_concrete_powder.png",
+      "color": "#a83632",
+      "entropy": 5.335319824511109,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

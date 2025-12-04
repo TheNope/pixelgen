@@ -1,0 +1,17 @@
+{
+  "name": "netherite_block",
+  "difficulty": "hard",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "netherite_block.png",
+      "color": "#423d3f",
+      "entropy": 4.669313494290979,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

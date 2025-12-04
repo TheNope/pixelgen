@@ -1,0 +1,19 @@
+{
+  "name": "brain_coral_block",
+  "difficulty": "easy",
+  "categories": [
+    "coral"
+  ],
+  "textures": [
+    {
+      "filename": "brain_coral_block.png",
+      "color": "#cf5b9f",
+      "entropy": 4.119300952570331,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

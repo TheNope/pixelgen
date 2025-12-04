@@ -1,0 +1,19 @@
+{
+  "name": "brown_wool",
+  "difficulty": "easy",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "brown_wool.png",
+      "color": "#724728",
+      "entropy": 5.917134160162225,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

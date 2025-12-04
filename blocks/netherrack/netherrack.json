@@ -1,0 +1,17 @@
+{
+  "name": "netherrack",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "netherrack.png",
+      "color": "#612626",
+      "entropy": 4.102073041993648,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

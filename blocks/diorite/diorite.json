@@ -1,0 +1,17 @@
+{
+  "name": "diorite",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "diorite.png",
+      "color": "#bcbcbc",
+      "entropy": 3.9841548909362885,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

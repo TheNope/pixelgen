@@ -1,0 +1,29 @@
+{
+  "name": "mangrove_log",
+  "difficulty": "easy",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "mangrove_log.png",
+      "color": "#534229",
+      "entropy": 3.7054350963805027,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    },
+    {
+      "filename": "mangrove_log_top.png",
+      "color": "#66302a",
+      "entropy": 4.371948657084515,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

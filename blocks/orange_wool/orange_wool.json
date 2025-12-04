@@ -1,0 +1,19 @@
+{
+  "name": "orange_wool",
+  "difficulty": "easy",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "orange_wool.png",
+      "color": "#f07613",
+      "entropy": 6.102393865398163,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

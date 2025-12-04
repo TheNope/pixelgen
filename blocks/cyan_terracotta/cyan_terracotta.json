@@ -1,0 +1,17 @@
+{
+  "name": "cyan_terracotta",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "cyan_terracotta.png",
+      "color": "#565b5b",
+      "entropy": 4.420165595406567,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

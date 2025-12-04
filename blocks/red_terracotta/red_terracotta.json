@@ -1,0 +1,17 @@
+{
+  "name": "red_terracotta",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "red_terracotta.png",
+      "color": "#8f3d2e",
+      "entropy": 4.465066878843362,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

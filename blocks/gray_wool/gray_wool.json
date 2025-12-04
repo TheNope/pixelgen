@@ -1,0 +1,19 @@
+{
+  "name": "gray_wool",
+  "difficulty": "easy",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "gray_wool.png",
+      "color": "#3e4447",
+      "entropy": 5.770684074853173,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

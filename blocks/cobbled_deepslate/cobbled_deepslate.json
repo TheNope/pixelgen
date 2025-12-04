@@ -1,0 +1,17 @@
+{
+  "name": "cobbled_deepslate",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "cobbled_deepslate.png",
+      "color": "#4d4d50",
+      "entropy": 4.073235937732312,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "lime_concrete_powder",
+  "difficulty": "easy",
+  "categories": [
+    "gravity"
+  ],
+  "textures": [
+    {
+      "filename": "lime_concrete_powder.png",
+      "color": "#7dbd29",
+      "entropy": 5.634444271044578,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

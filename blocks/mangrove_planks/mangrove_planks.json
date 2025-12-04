@@ -1,0 +1,19 @@
+{
+  "name": "mangrove_planks",
+  "difficulty": "easy",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "mangrove_planks.png",
+      "color": "#753630",
+      "entropy": 4.174259068705245,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

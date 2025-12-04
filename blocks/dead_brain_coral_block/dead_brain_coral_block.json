@@ -1,0 +1,17 @@
+{
+  "name": "dead_brain_coral_block",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "dead_brain_coral_block.png",
+      "color": "#7c7572",
+      "entropy": 4.040201625825099,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

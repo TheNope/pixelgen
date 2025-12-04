@@ -1,0 +1,17 @@
+{
+  "name": "lime_concrete",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "lime_concrete.png",
+      "color": "#5ea818",
+      "entropy": 3.304318095317353,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

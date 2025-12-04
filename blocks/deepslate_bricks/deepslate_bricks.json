@@ -1,0 +1,17 @@
+{
+  "name": "deepslate_bricks",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "deepslate_bricks.png",
+      "color": "#464647",
+      "entropy": 4.295116975395073,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

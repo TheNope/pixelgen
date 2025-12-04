@@ -1,0 +1,17 @@
+{
+  "name": "purple_terracotta",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "purple_terracotta.png",
+      "color": "#764656",
+      "entropy": 4.542135394047861,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

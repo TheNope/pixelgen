@@ -1,0 +1,17 @@
+{
+  "name": "polished_deepslate",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "polished_deepslate.png",
+      "color": "#484849",
+      "entropy": 4.18730932760112,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

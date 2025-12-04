@@ -1,0 +1,17 @@
+{
+  "name": "polished_granite",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "polished_granite.png",
+      "color": "#9a6a59",
+      "entropy": 4.045170593026369,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "pink_terracotta",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "pink_terracotta.png",
+      "color": "#a14e4e",
+      "entropy": 4.632736899139407,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

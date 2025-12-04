@@ -1,0 +1,17 @@
+{
+  "name": "crimson_planks",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "crimson_planks.png",
+      "color": "#653046",
+      "entropy": 4.307746931113241,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

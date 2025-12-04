@@ -1,0 +1,19 @@
+{
+  "name": "oak_planks",
+  "difficulty": "easy",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "oak_planks.png",
+      "color": "#a2824e",
+      "entropy": 4.307746931113241,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

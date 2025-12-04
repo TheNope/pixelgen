@@ -1,0 +1,19 @@
+{
+  "name": "fire_coral_block",
+  "difficulty": "easy",
+  "categories": [
+    "coral"
+  ],
+  "textures": [
+    {
+      "filename": "fire_coral_block.png",
+      "color": "#a3232e",
+      "entropy": 3.738419448131799,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

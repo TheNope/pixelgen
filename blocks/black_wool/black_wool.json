@@ -1,0 +1,19 @@
+{
+  "name": "black_wool",
+  "difficulty": "easy",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "black_wool.png",
+      "color": "#141519",
+      "entropy": 5.906465115271112,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

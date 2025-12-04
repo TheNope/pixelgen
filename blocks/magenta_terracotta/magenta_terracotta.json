@@ -1,0 +1,17 @@
+{
+  "name": "magenta_terracotta",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "magenta_terracotta.png",
+      "color": "#95586c",
+      "entropy": 4.521175855380667,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

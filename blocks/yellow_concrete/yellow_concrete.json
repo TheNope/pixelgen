@@ -1,0 +1,17 @@
+{
+  "name": "yellow_concrete",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "yellow_concrete.png",
+      "color": "#f0af15",
+      "entropy": 3.2578288008390888,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

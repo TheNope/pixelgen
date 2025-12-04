@@ -1,0 +1,17 @@
+{
+  "name": "lapis_block",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "lapis_block.png",
+      "color": "#1e438c",
+      "entropy": 4.437850680639255,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}
