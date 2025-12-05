@@ -7,6 +7,8 @@
       "filename": "yellow_concrete.png",
       "color": "#f0af15",
       "entropy": 3.2578288008390888,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

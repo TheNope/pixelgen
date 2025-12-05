@@ -7,6 +7,8 @@
       "filename": "magenta_concrete.png",
       "color": "#a9309f",
       "entropy": 3.3606051706208406,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

@@ -7,6 +7,8 @@
       "filename": "diorite.png",
       "color": "#bcbcbc",
       "entropy": 3.9841548909362885,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

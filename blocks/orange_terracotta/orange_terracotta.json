@@ -7,6 +7,8 @@
       "filename": "orange_terracotta.png",
       "color": "#a15325",
       "entropy": 4.407952667129725,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

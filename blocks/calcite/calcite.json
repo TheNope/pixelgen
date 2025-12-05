@@ -7,6 +7,8 @@
       "filename": "calcite.png",
       "color": "#dfe0dc",
       "entropy": 3.93479532891078,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

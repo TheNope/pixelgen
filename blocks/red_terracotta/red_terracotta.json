@@ -7,6 +7,8 @@
       "filename": "red_terracotta.png",
       "color": "#8f3d2e",
       "entropy": 4.465066878843362,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

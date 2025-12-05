@@ -9,6 +9,8 @@
       "filename": "bamboo_block.png",
       "color": "#7f9039",
       "entropy": 4.891683752656774,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",
@@ -19,6 +21,8 @@
       "filename": "bamboo_block_top.png",
       "color": "#8b8d3e",
       "entropy": 4.227331953613789,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

@@ -1,0 +1,21 @@
+{
+  "name": "sand",
+  "difficulty": "easy",
+  "categories": [
+    "gravity"
+  ],
+  "textures": [
+    {
+      "filename": "sand.png",
+      "color": "#dbcfa3",
+      "entropy": 3.551573261912425,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

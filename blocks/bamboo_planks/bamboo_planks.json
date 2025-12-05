@@ -9,6 +9,8 @@
       "filename": "bamboo_planks.png",
       "color": "#c1ad50",
       "entropy": 4.761971284389785,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

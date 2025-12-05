@@ -7,6 +7,8 @@
       "filename": "polished_deepslate.png",
       "color": "#484849",
       "entropy": 4.18730932760112,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

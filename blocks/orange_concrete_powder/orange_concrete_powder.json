@@ -9,6 +9,8 @@
       "filename": "orange_concrete_powder.png",
       "color": "#e3831f",
       "entropy": 6.305528401468725,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

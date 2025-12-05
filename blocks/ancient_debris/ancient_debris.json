@@ -1,0 +1,28 @@
+{
+  "name": "ancient_debris",
+  "difficulty": "hard",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "ancient_debris_side.png",
+      "color": "#5f3f37",
+      "entropy": 4.137999992221374,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "sides"
+      ]
+    },
+    {
+      "filename": "ancient_debris_top.png",
+      "color": "#5e423a",
+      "entropy": 4.311132517345492,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom"
+      ]
+    }
+  ]
+}

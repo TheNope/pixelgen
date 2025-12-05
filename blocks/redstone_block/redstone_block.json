@@ -7,6 +7,8 @@
       "filename": "redstone_block.png",
       "color": "#af1805",
       "entropy": 3.278662397204873,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

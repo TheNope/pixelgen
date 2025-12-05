@@ -1,0 +1,19 @@
+{
+  "name": "prismarine_bricks",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "prismarine_bricks.png",
+      "color": "#63ab9e",
+      "entropy": 4.398035811383215,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

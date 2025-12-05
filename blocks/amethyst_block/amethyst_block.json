@@ -7,6 +7,8 @@
       "filename": "amethyst_block.png",
       "color": "#8561bf",
       "entropy": 4.112053051996011,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

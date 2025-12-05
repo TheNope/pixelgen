@@ -9,6 +9,8 @@
       "filename": "white_concrete_powder.png",
       "color": "#e1e3e3",
       "entropy": 6.47169030948485,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

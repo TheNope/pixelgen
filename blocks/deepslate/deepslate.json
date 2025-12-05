@@ -7,6 +7,8 @@
       "filename": "deepslate.png",
       "color": "#505052",
       "entropy": 3.7594757246907715,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",
@@ -17,6 +19,8 @@
       "filename": "deepslate_top.png",
       "color": "#575759",
       "entropy": 3.8850269447720898,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

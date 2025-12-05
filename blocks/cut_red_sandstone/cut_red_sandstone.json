@@ -1,0 +1,17 @@
+{
+  "name": "cut_red_sandstone",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "cut_red_sandstone.png",
+      "color": "#bd651f",
+      "entropy": 4.054843215408969,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "sides"
+      ]
+    }
+  ]
+}

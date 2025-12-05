@@ -9,6 +9,8 @@
       "filename": "light_gray_wool.png",
       "color": "#8e8e86",
       "entropy": 6.240943469682236,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

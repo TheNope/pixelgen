@@ -1,0 +1,31 @@
+{
+  "name": "ochre_froglight",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "ochre_froglight_side.png",
+      "color": "#f5e9b5",
+      "entropy": 4.2287543212368846,
+      "luminous": true,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    },
+    {
+      "filename": "ochre_froglight_top.png",
+      "color": "#faf5ce",
+      "entropy": 3.5605326986955426,
+      "luminous": true,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

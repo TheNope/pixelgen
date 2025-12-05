@@ -7,6 +7,8 @@
       "filename": "deepslate_bricks.png",
       "color": "#464647",
       "entropy": 4.295116975395073,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

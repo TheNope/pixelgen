@@ -7,6 +7,8 @@
       "filename": "lime_concrete.png",
       "color": "#5ea818",
       "entropy": 3.304318095317353,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

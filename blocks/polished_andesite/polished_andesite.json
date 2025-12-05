@@ -7,6 +7,8 @@
       "filename": "polished_andesite.png",
       "color": "#848685",
       "entropy": 4.249584407356487,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

@@ -7,6 +7,8 @@
       "filename": "crimson_planks.png",
       "color": "#653046",
       "entropy": 4.307746931113241,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

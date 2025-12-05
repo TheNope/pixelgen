@@ -7,6 +7,8 @@
       "filename": "granite.png",
       "color": "#956755",
       "entropy": 4.129472774587314,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

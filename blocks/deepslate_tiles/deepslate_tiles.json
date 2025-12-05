@@ -7,6 +7,8 @@
       "filename": "deepslate_tiles.png",
       "color": "#363637",
       "entropy": 4.035092599606047,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

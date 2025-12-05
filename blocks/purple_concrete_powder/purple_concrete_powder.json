@@ -9,6 +9,8 @@
       "filename": "purple_concrete_powder.png",
       "color": "#8337b1",
       "entropy": 6.044807873868876,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

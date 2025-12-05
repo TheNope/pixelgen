@@ -1,0 +1,19 @@
+{
+  "name": "diamond_block",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "diamond_block.png",
+      "color": "#62ede4",
+      "entropy": 4.452910015458605,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "tuff_bricks",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "tuff_bricks.png",
+      "color": "#62665f",
+      "entropy": 4.791968383568164,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

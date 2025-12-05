@@ -9,6 +9,8 @@
       "filename": "oak_planks.png",
       "color": "#a2824e",
       "entropy": 4.307746931113241,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

@@ -1,0 +1,31 @@
+{
+  "name": "pearlescent_froglight",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "pearlescent_froglight_side.png",
+      "color": "#ebe0e4",
+      "entropy": 4.2287543212368846,
+      "luminous": true,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    },
+    {
+      "filename": "pearlescent_froglight_top.png",
+      "color": "#f5f0ef",
+      "entropy": 3.5605326986955426,
+      "luminous": true,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

@@ -9,6 +9,8 @@
       "filename": "green_wool.png",
       "color": "#546d1b",
       "entropy": 5.843218189728953,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

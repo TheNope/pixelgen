@@ -1,0 +1,19 @@
+{
+  "name": "emerald_block",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "emerald_block.png",
+      "color": "#2acb57",
+      "entropy": 3.931185489624288,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

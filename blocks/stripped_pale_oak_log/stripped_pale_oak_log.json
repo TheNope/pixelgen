@@ -9,6 +9,8 @@
       "filename": "stripped_pale_oak_log.png",
       "color": "#f5eeec",
       "entropy": 3.6337500396068516,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",
@@ -19,6 +21,8 @@
       "filename": "stripped_pale_oak_log_top.png",
       "color": "#ebe2e1",
       "entropy": 4.269240770560651,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

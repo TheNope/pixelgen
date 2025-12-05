@@ -9,6 +9,8 @@
       "filename": "birch_planks.png",
       "color": "#c0af79",
       "entropy": 4.1926132490618375,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

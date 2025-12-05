@@ -7,6 +7,8 @@
       "filename": "stone_bricks.png",
       "color": "#7a797a",
       "entropy": 4.318920957204286,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

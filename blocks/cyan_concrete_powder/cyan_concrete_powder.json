@@ -9,6 +9,8 @@
       "filename": "cyan_concrete_powder.png",
       "color": "#24939d",
       "entropy": 5.395623860925255,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

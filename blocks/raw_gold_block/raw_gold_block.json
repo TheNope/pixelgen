@@ -1,0 +1,19 @@
+{
+  "name": "raw_gold_block",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "raw_gold_block.png",
+      "color": "#dda92e",
+      "entropy": 4.084876888996784,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

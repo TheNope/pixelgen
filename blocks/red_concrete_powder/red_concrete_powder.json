@@ -9,6 +9,8 @@
       "filename": "red_concrete_powder.png",
       "color": "#a83632",
       "entropy": 5.335319824511109,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

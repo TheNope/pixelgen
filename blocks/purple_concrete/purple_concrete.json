@@ -7,6 +7,8 @@
       "filename": "purple_concrete.png",
       "color": "#641f9c",
       "entropy": 2.961789646889632,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

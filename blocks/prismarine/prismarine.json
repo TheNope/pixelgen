@@ -1,0 +1,19 @@
+{
+  "name": "prismarine",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "prismarine.png",
+      "color": "#62a291",
+      "entropy": 3.8684035093553826,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

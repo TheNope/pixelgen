@@ -7,6 +7,8 @@
       "filename": "polished_granite.png",
       "color": "#9a6a59",
       "entropy": 4.045170593026369,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

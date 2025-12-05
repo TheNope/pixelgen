@@ -7,6 +7,8 @@
       "filename": "waxed_weathered_chiseled_copper.png",
       "color": "#68966f",
       "entropy": 4.189735479057423,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

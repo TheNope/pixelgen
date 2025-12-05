@@ -1,0 +1,19 @@
+{
+  "name": "glowstone",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "glowstone.png",
+      "color": "#ab8354",
+      "entropy": 4.444957949629767,
+      "luminous": true,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "red_sandstone",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "red_sandstone.png",
+      "color": "#ba631d",
+      "entropy": 4.196709325104318,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "sides"
+      ]
+    },
+    {
+      "filename": "red_sandstone_top.png",
+      "color": "#b5611f",
+      "entropy": 3.410014637693565,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top"
+      ]
+    },
+    {
+      "filename": "red_sandstone_bottom.png",
+      "color": "#b9621c",
+      "entropy": 4.041758115676186,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "bottom"
+      ]
+    }
+  ]
+}

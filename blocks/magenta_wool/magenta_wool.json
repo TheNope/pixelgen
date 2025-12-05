@@ -9,6 +9,8 @@
       "filename": "magenta_wool.png",
       "color": "#bd44b3",
       "entropy": 6.4656229415114135,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

@@ -9,6 +9,8 @@
       "filename": "brain_coral_block.png",
       "color": "#cf5b9f",
       "entropy": 4.119300952570331,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

@@ -9,6 +9,8 @@
       "filename": "cherry_planks.png",
       "color": "#e2b2ac",
       "entropy": 4.025124451755716,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

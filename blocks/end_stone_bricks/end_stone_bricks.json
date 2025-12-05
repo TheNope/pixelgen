@@ -1,0 +1,19 @@
+{
+  "name": "end_stone_bricks",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "end_stone_bricks.png",
+      "color": "#dae0a2",
+      "entropy": 4.354634373051831,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

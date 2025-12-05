@@ -1,0 +1,21 @@
+{
+  "name": "coal_block",
+  "difficulty": "medium",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "coal_block.png",
+      "color": "#100f0f",
+      "entropy": 3.512801442164664,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

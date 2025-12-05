@@ -1,0 +1,19 @@
+{
+  "name": "crying_obsidian",
+  "difficulty": "hard",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "crying_obsidian.png",
+      "color": "#200a3c",
+      "entropy": 4.439941822904457,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

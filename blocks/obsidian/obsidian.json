@@ -1,0 +1,19 @@
+{
+  "name": "obsidian",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "obsidian.png",
+      "color": "#0f0a18",
+      "entropy": 3.761517045954449,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

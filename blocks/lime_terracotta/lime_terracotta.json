@@ -7,6 +7,8 @@
       "filename": "lime_terracotta.png",
       "color": "#677534",
       "entropy": 4.359599327738659,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

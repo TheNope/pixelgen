@@ -1,0 +1,55 @@
+{
+  "name": "waxed_weathered_copper_bulb",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "waxed_weathered_copper_bulb.png",
+      "color": "#5c7e63",
+      "entropy": 4.654190906588783,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    },
+    {
+      "filename": "waxed_weathered_copper_bulb_powered.png",
+      "color": "#5e7d62",
+      "entropy": 4.756326596118906,
+      "luminous": false,
+      "powered": true,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    },
+    {
+      "filename": "waxed_weathered_copper_bulb_lit.png",
+      "color": "#9c9d62",
+      "entropy": 5.469747182599723,
+      "luminous": true,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    },
+    {
+      "filename": "waxed_weathered_copper_bulb_lit_powered.png",
+      "color": "#9d9b61",
+      "entropy": 5.493184682599722,
+      "luminous": true,
+      "powered": true,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

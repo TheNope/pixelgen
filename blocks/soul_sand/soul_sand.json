@@ -1,0 +1,19 @@
+{
+  "name": "soul_sand",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "soul_sand.png",
+      "color": "#513e32",
+      "entropy": 4.055546125670606,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

@@ -9,6 +9,8 @@
       "filename": "cyan_wool.png",
       "color": "#158991",
       "entropy": 4.795537667167697,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

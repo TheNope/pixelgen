@@ -1,0 +1,21 @@
+{
+  "name": "gravel",
+  "difficulty": "easy",
+  "categories": [
+    "gravity"
+  ],
+  "textures": [
+    {
+      "filename": "gravel.png",
+      "color": "#837f7e",
+      "entropy": 4.015723340833374,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

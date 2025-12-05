@@ -9,6 +9,8 @@
       "filename": "jungle_planks.png",
       "color": "#a07350",
       "entropy": 4.307746931113241,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

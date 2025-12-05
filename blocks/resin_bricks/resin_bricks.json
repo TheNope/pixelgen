@@ -1,0 +1,19 @@
+{
+  "name": "resin_bricks",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "resin_bricks.png",
+      "color": "#cd5818",
+      "entropy": 4.093943590082905,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

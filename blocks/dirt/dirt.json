@@ -7,6 +7,8 @@
       "filename": "dirt.png",
       "color": "#866043",
       "entropy": 3.596211278132105,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

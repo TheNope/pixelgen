@@ -7,6 +7,8 @@
       "filename": "brown_terracotta.png",
       "color": "#4d3323",
       "entropy": 3.87001340558609,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

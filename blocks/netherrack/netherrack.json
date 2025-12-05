@@ -7,6 +7,8 @@
       "filename": "netherrack.png",
       "color": "#612626",
       "entropy": 4.102073041993648,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

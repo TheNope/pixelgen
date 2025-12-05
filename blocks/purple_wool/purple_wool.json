@@ -9,6 +9,8 @@
       "filename": "purple_wool.png",
       "color": "#792aac",
       "entropy": 6.148700286332528,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

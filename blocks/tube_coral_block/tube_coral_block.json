@@ -9,6 +9,8 @@
       "filename": "tube_coral_block.png",
       "color": "#3157ce",
       "entropy": 3.7785893571103135,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

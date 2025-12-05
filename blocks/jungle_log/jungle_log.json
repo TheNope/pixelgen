@@ -9,6 +9,8 @@
       "filename": "jungle_log.png",
       "color": "#554319",
       "entropy": 4.240604852536681,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",
@@ -19,6 +21,8 @@
       "filename": "jungle_log_top.png",
       "color": "#956d46",
       "entropy": 4.402285954127804,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

@@ -1,0 +1,19 @@
+{
+  "name": "sea_lantern",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "sea_lantern.png",
+      "color": "#acc8be",
+      "entropy": 7.061177344958466,
+      "luminous": true,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

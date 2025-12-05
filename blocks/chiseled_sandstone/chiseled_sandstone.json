@@ -1,0 +1,17 @@
+{
+  "name": "chiseled_sandstone",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "chiseled_sandstone.png",
+      "color": "#d8ca9b",
+      "entropy": 4.261660212662002,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "sides"
+      ]
+    }
+  ]
+}

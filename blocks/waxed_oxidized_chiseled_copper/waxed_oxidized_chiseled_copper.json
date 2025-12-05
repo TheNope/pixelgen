@@ -7,6 +7,8 @@
       "filename": "waxed_oxidized_chiseled_copper.png",
       "color": "#53a184",
       "entropy": 4.2045820023342015,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

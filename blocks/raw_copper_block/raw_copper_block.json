@@ -1,0 +1,19 @@
+{
+  "name": "raw_copper_block",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "raw_copper_block.png",
+      "color": "#9a694f",
+      "entropy": 5.090201763972953,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

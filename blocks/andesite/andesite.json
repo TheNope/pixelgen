@@ -7,6 +7,8 @@
       "filename": "andesite.png",
       "color": "#888888",
       "entropy": 3.8794376556793986,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

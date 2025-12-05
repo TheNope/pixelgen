@@ -1,0 +1,31 @@
+{
+  "name": "verdant_froglight",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "verdant_froglight_side.png",
+      "color": "#d3ead0",
+      "entropy": 4.2287543212368846,
+      "luminous": true,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    },
+    {
+      "filename": "verdant_froglight_top.png",
+      "color": "#e5f4e4",
+      "entropy": 3.5605326986955426,
+      "luminous": true,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

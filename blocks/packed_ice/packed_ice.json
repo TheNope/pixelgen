@@ -1,0 +1,19 @@
+{
+  "name": "packed_ice",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "packed_ice.png",
+      "color": "#8db4fa",
+      "entropy": 3.6319789279117423,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

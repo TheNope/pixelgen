@@ -7,6 +7,8 @@
       "filename": "dead_horn_coral_block.png",
       "color": "#857e7a",
       "entropy": 4.004680769409477,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

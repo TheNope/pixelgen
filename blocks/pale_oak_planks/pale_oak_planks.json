@@ -9,6 +9,8 @@
       "filename": "pale_oak_planks.png",
       "color": "#e3d9d8",
       "entropy": 4.307746931113241,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

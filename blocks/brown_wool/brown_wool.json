@@ -9,6 +9,8 @@
       "filename": "brown_wool.png",
       "color": "#724728",
       "entropy": 5.917134160162225,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

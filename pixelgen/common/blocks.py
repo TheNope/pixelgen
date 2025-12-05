@@ -8,16 +8,18 @@ from PIL import Image, ImageColor
 
 
 class Difficulty(Enum):
-    EASY = 0
-    MEDIUM = 1
-    HARD = 2
-    UNOBTAINABLE = 3
+    EASY = 1
+    MEDIUM = 2
+    HARD = 3
+    UNOBTAINABLE = 9999
 
 
 class BlockCategory(Enum):
     FLAMMABLE = 0
-    GRAVITY = 1
-    CORAL = 2
+    MELTING = 1
+    GRAVITY = 2
+    LUMINOUS = 3
+    CORAL = 4
 
 
 class Direction(Enum):
@@ -55,6 +57,8 @@ class Texture:
     color: RGBColor
     entropy: float
     directions: list[Direction]
+    luminous: bool
+    powered: bool
 
     @staticmethod
     def from_dict(
@@ -67,6 +71,8 @@ class Texture:
         color = ImageColor.getrgb(data.get("color", "#000000"))
         entropy = data.get("entropy", 0)
         directions_list = data.get("directions", [])
+        luminous = data.get("luminous", False)
+        powered = data.get("powered", False)
 
         directions: list[Direction] = []
         for direction_item in directions_list:
@@ -78,6 +84,8 @@ class Texture:
             color=RGBColor.from_tuple(color),
             entropy=entropy,
             directions=directions,
+            luminous=luminous,
+            powered=powered
         )
 
         if calculate_texture_values:
@@ -90,7 +98,7 @@ class Texture:
         return texture
 
     def calculate_score(self, block: "Block", color: RGBColor) -> float:
-        return self.color.calculate_score(color) * self.entropy
+        return self.color.calculate_score(color) * self.entropy #* block.difficulty.value
 
     def to_dict(self) -> dict[str, Any]:
         return_dict: dict[str, Any] = {}
@@ -98,6 +106,8 @@ class Texture:
         return_dict["filename"] = self.filepath.name
         return_dict["color"] = self.color.to_str()
         return_dict["entropy"] = self.entropy
+        return_dict["luminous"] = self.luminous
+        return_dict["powered"] = self.powered
 
         directions: list[str] = []
         for direction_item in self.directions:

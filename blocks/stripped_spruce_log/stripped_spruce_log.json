@@ -9,6 +9,8 @@
       "filename": "stripped_spruce_log.png",
       "color": "#735934",
       "entropy": 4.231168437825867,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",
@@ -19,6 +21,8 @@
       "filename": "stripped_spruce_log_top.png",
       "color": "#69502e",
       "entropy": 4.295687104181118,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

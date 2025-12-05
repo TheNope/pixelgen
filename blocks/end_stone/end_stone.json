@@ -1,0 +1,19 @@
+{
+  "name": "end_stone",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "end_stone.png",
+      "color": "#dbde9e",
+      "entropy": 3.889220881701333,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

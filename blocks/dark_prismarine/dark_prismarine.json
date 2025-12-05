@@ -1,0 +1,19 @@
+{
+  "name": "dark_prismarine",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "dark_prismarine.png",
+      "color": "#335b4b",
+      "entropy": 4.062479465882278,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

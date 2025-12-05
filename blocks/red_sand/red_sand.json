@@ -1,0 +1,21 @@
+{
+  "name": "red_sand",
+  "difficulty": "easy",
+  "categories": [
+    "gravity"
+  ],
+  "textures": [
+    {
+      "filename": "red_sand.png",
+      "color": "#be6621",
+      "entropy": 3.551573261912425,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

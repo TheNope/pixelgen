@@ -9,6 +9,8 @@
       "filename": "stripped_cherry_log.png",
       "color": "#d79194",
       "entropy": 3.9696852339361524,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",
@@ -19,6 +21,8 @@
       "filename": "stripped_cherry_log_top.png",
       "color": "#dda49d",
       "entropy": 4.283182754978937,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

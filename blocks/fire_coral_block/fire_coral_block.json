@@ -9,6 +9,8 @@
       "filename": "fire_coral_block.png",
       "color": "#a3232e",
       "entropy": 3.738419448131799,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

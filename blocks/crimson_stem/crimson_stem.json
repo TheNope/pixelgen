@@ -7,6 +7,8 @@
       "filename": "crimson_stem.png",
       "color": "#5d1a1e",
       "entropy": 4.227172288957634,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",
@@ -17,6 +19,8 @@
       "filename": "crimson_stem_top.png",
       "color": "#703146",
       "entropy": 4.501629153991753,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

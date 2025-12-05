@@ -7,6 +7,8 @@
       "filename": "light_gray_terracotta.png",
       "color": "#876a61",
       "entropy": 4.098398606602239,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

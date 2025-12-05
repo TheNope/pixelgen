@@ -9,6 +9,8 @@
       "filename": "spruce_planks.png",
       "color": "#725430",
       "entropy": 4.235703204821523,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

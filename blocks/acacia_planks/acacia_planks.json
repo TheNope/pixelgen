@@ -9,6 +9,8 @@
       "filename": "acacia_planks.png",
       "color": "#a85a32",
       "entropy": 4.3040431763323,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

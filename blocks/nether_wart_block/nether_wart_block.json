@@ -7,6 +7,8 @@
       "filename": "nether_wart_block.png",
       "color": "#720202",
       "entropy": 2.7313945348588873,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

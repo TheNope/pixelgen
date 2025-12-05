@@ -1,0 +1,19 @@
+{
+  "name": "polished_tuff",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "polished_tuff.png",
+      "color": "#616863",
+      "entropy": 4.158024498903363,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

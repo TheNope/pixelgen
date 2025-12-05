@@ -7,6 +7,8 @@
       "filename": "waxed_weathered_cut_copper.png",
       "color": "#6d916b",
       "entropy": 4.383530798879461,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

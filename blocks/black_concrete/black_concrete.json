@@ -7,6 +7,8 @@
       "filename": "black_concrete.png",
       "color": "#080a0f",
       "entropy": 3.513758455548464,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

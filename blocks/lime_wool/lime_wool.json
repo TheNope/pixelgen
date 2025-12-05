@@ -9,6 +9,8 @@
       "filename": "lime_wool.png",
       "color": "#70b919",
       "entropy": 5.287606929043448,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

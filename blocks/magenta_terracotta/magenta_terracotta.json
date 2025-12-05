@@ -7,6 +7,8 @@
       "filename": "magenta_terracotta.png",
       "color": "#95586c",
       "entropy": 4.521175855380667,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

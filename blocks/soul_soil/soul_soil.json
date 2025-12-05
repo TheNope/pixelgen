@@ -1,0 +1,19 @@
+{
+  "name": "soul_soil",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "soul_soil.png",
+      "color": "#4b392e",
+      "entropy": 3.773888242802699,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

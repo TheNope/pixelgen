@@ -1,0 +1,19 @@
+{
+  "name": "powder_snow",
+  "difficulty": "unobtainable",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "powder_snow.png",
+      "color": "#f8fdfd",
+      "entropy": 3.053157001095562,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

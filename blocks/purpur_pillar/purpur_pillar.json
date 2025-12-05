@@ -1,0 +1,31 @@
+{
+  "name": "purpur_pillar",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "purpur_pillar.png",
+      "color": "#ab81ab",
+      "entropy": 4.2981212148079,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    },
+    {
+      "filename": "purpur_pillar_top.png",
+      "color": "#ab80ab",
+      "entropy": 4.224415983662065,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

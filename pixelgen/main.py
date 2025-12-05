@@ -4,7 +4,7 @@ import sys
 from PIL import Image
 
 from pixelgen import load_blocks
-from pixelgen.common.blocks import Block, RGBColor, Texture
+from pixelgen.common.blocks import Block, Direction, RGBColor, Texture
 
 
 def generate_pixelart():
@@ -33,6 +33,10 @@ def generate_pixelart():
                 best_texture_score = None
                 for block in blocks:
                     for texture in block.textures:
+                        # only sideway pixelart is supported for now
+                        if Direction.SIDES not in texture.directions:
+                            continue
+
                         score = texture.calculate_score(block, pixel_color)
 
                         if best_texture_score is None or score < best_texture_score:
@@ -43,7 +47,7 @@ def generate_pixelart():
                 if best_block is None or best_texture is None:
                     raise ValueError("No blocks found")
                 row.append((best_block, best_texture))
-                print((x * height + y) / total_pixels * 100, " %")
+            print((x * height + y) / total_pixels * 100, " %")
             result.append(row)
 
     output_image = Image.new(mode="RGB", size=(width * 16, height * 16))
@@ -61,7 +65,7 @@ def generate_pixelart():
             offset = (row_count * 16, column_count * 16)
             output_image.paste(Image.open(match[1].filepath), offset)
 
-            print((row_count * height + column_count) / total_pixels * 100, " %")
+        print((row_count * height + column_count) / total_pixels * 100, " %")
 
     output_image.save("output.png")
 

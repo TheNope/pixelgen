@@ -7,6 +7,8 @@
       "filename": "waxed_cut_copper.png",
       "color": "#bf6a50",
       "entropy": 4.116011309670544,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

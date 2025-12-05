@@ -1,0 +1,19 @@
+{
+  "name": "raw_iron_block",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "raw_iron_block.png",
+      "color": "#a6876b",
+      "entropy": 4.132869121272625,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

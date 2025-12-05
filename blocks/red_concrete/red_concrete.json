@@ -7,6 +7,8 @@
       "filename": "red_concrete.png",
       "color": "#8e2020",
       "entropy": 3.2045187065584693,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

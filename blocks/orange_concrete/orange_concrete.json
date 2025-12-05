@@ -7,6 +7,8 @@
       "filename": "orange_concrete.png",
       "color": "#e06100",
       "entropy": 3.1951764607008672,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

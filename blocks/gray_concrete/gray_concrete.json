@@ -7,6 +7,8 @@
       "filename": "gray_concrete.png",
       "color": "#36393d",
       "entropy": 2.701876987879425,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

@@ -9,6 +9,8 @@
       "filename": "bubble_coral_block.png",
       "color": "#a51aa2",
       "entropy": 3.8066493686596217,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

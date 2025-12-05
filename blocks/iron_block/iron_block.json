@@ -1,0 +1,19 @@
+{
+  "name": "iron_block",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "iron_block.png",
+      "color": "#dcdcdc",
+      "entropy": 4.4784740280185655,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

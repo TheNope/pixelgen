@@ -9,6 +9,8 @@
       "filename": "pink_wool.png",
       "color": "#ed8dac",
       "entropy": 6.012077525363157,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

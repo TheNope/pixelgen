@@ -1,0 +1,19 @@
+{
+  "name": "purpur_block",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "purpur_block.png",
+      "color": "#a97da9",
+      "entropy": 4.290063359333434,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

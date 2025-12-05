@@ -7,6 +7,8 @@
       "filename": "cyan_concrete.png",
       "color": "#157788",
       "entropy": 2.984020392711855,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

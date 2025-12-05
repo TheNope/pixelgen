@@ -7,6 +7,8 @@
       "filename": "pink_concrete.png",
       "color": "#d5658e",
       "entropy": 3.25021318794755,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

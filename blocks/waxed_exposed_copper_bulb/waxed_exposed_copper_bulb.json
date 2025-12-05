@@ -1,0 +1,55 @@
+{
+  "name": "waxed_exposed_copper_bulb",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "waxed_exposed_copper_bulb.png",
+      "color": "#876b59",
+      "entropy": 4.694704840654608,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    },
+    {
+      "filename": "waxed_exposed_copper_bulb_powered.png",
+      "color": "#886a59",
+      "entropy": 4.718142340654607,
+      "luminous": false,
+      "powered": true,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    },
+    {
+      "filename": "waxed_exposed_copper_bulb_lit.png",
+      "color": "#c29164",
+      "entropy": 5.246784087824864,
+      "luminous": true,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    },
+    {
+      "filename": "waxed_exposed_copper_bulb_lit_powered.png",
+      "color": "#c39063",
+      "entropy": 5.270221587824863,
+      "luminous": true,
+      "powered": true,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

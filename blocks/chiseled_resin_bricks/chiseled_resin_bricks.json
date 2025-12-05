@@ -1,0 +1,19 @@
+{
+  "name": "chiseled_resin_bricks",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "chiseled_resin_bricks.png",
+      "color": "#c85418",
+      "entropy": 4.077618916076996,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

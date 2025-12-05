@@ -7,6 +7,8 @@
       "filename": "purple_terracotta.png",
       "color": "#764656",
       "entropy": 4.542135394047861,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

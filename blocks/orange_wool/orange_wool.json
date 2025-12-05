@@ -9,6 +9,8 @@
       "filename": "orange_wool.png",
       "color": "#f07613",
       "entropy": 6.102393865398163,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

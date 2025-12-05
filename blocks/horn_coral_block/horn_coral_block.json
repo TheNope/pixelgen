@@ -9,6 +9,8 @@
       "filename": "horn_coral_block.png",
       "color": "#d8c742",
       "entropy": 4.004680769409476,
+      "luminous": false,
+      "powered": false,
       "directions": [
         "top",
         "bottom",

@@ -1,0 +1,19 @@
+{
+  "name": "blue_ice",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "blue_ice.png",
+      "color": "#74a7fd",
+      "entropy": 3.5043339601128864,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}
