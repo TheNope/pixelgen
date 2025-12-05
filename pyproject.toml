@@ -13,8 +13,8 @@ dependencies = [
 ]
 
 [tool.poetry.scripts]
-update_blocks = "pixelgen.load_blocks:update_blocks"
-generate = "pixelgen.main:generate_pixelart"
+update = "pixelgen.main:update"
+generate = "pixelgen.main:generate"
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]

@@ -34,6 +34,18 @@ class RGBColor:
     green: int
     blue: int
 
+    def __getitem__(self, index) -> int:
+        if index == 0:
+            return self.red
+        elif index == 1:
+            return self.green
+        elif index == 2:
+            return self.blue
+
+        raise KeyError(
+            f"Index {index} out of range for class {self.__class__.__name__}"
+        )
+
     @staticmethod
     def from_tuple(
         tuple: tuple[int, int, int] | tuple[int, int, int, int],
@@ -85,7 +97,7 @@ class Texture:
             entropy=entropy,
             directions=directions,
             luminous=luminous,
-            powered=powered
+            powered=powered,
         )
 
         if calculate_texture_values:
@@ -97,8 +109,8 @@ class Texture:
 
         return texture
 
-    def calculate_score(self, block: "Block", color: RGBColor) -> float:
-        return self.color.calculate_score(color) * self.entropy #* block.difficulty.value
+    def calculate_score(self, color: RGBColor) -> float:
+        return self.color.calculate_score(color) * self.entropy
 
     def to_dict(self) -> dict[str, Any]:
         return_dict: dict[str, Any] = {}
