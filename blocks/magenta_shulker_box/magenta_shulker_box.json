@@ -1,0 +1,20 @@
+{
+  "name": "magenta_shulker_box",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "magenta_shulker_box.png",
+      "color": "#ad36a3",
+      "entropy": 4.993366100182008,
+      "colordiff": 1.321301112145535,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

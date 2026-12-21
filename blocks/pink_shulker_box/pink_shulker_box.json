@@ -1,0 +1,20 @@
+{
+  "name": "pink_shulker_box",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "pink_shulker_box.png",
+      "color": "#e6799d",
+      "entropy": 5.0501132237860915,
+      "colordiff": 1.4473775388962218,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

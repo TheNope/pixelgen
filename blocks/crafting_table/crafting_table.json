@@ -1,0 +1,42 @@
+{
+  "name": "crafting_table",
+  "difficulty": "easy",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "crafting_table_top.png",
+      "color": "#77492a",
+      "entropy": 4.421498759837306,
+      "colordiff": 2.8857531953742255,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top"
+      ]
+    },
+    {
+      "filename": "crafting_table_front.png",
+      "color": "#816946",
+      "entropy": 5.373722794992168,
+      "colordiff": 6.622208813493788,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "sides"
+      ]
+    },
+    {
+      "filename": "crafting_table_side.png",
+      "color": "#80663f",
+      "entropy": 5.1601162108168275,
+      "colordiff": 4.8830648376215855,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "sides"
+      ]
+    }
+  ]
+}

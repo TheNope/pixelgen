@@ -7,6 +7,7 @@
       "filename": "verdant_froglight_side.png",
       "color": "#d3ead0",
       "entropy": 4.2287543212368846,
+      "colordiff": 2.6275337253295445,
       "luminous": true,
       "powered": false,
       "directions": [
@@ -19,6 +20,7 @@
       "filename": "verdant_froglight_top.png",
       "color": "#e5f4e4",
       "entropy": 3.5605326986955426,
+      "colordiff": 2.0357489528073103,
       "luminous": true,
       "powered": false,
       "directions": [

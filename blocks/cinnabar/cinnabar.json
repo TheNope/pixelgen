@@ -1,0 +1,20 @@
+{
+  "name": "cinnabar",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "cinnabar.png",
+      "color": "#97524e",
+      "entropy": 4.473931552518309,
+      "colordiff": 1.6315534067068242,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

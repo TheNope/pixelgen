@@ -9,6 +9,7 @@
       "filename": "light_blue_concrete_powder.png",
       "color": "#4ab4d5",
       "entropy": 6.600201876879624,
+      "colordiff": 1.5609058535667568,
       "luminous": false,
       "powered": false,
       "directions": [

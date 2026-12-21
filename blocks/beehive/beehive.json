@@ -1,0 +1,54 @@
+{
+  "name": "beehive",
+  "difficulty": "medium",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "beehive_end.png",
+      "color": "#b4925a",
+      "entropy": 3.6760570002349136,
+      "colordiff": 1.359694178014612,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom"
+      ]
+    },
+    {
+      "filename": "beehive_front.png",
+      "color": "#9f804d",
+      "entropy": 4.43085062592245,
+      "colordiff": 1.7825858904494125,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "sides"
+      ]
+    },
+    {
+      "filename": "beehive_front_honey.png",
+      "color": "#a7834a",
+      "entropy": 4.774396723089754,
+      "colordiff": 2.7109318152951754,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "sides"
+      ]
+    },
+    {
+      "filename": "beehive_side.png",
+      "color": "#9d7e4b",
+      "entropy": 4.422474459108544,
+      "colordiff": 1.7825858904494125,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "sides"
+      ]
+    }
+  ]
+}

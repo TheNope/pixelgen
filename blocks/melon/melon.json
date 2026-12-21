@@ -1,0 +1,30 @@
+{
+  "name": "melon",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "melon_side.png",
+      "color": "#72921e",
+      "entropy": 3.6219993398255625,
+      "colordiff": 1.6188578686924815,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "sides"
+      ]
+    },
+    {
+      "filename": "melon_top.png",
+      "color": "#6f901e",
+      "entropy": 3.4966183020744963,
+      "colordiff": 1.709844979329221,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom"
+      ]
+    }
+  ]
+}

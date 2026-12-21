@@ -9,6 +9,7 @@
       "filename": "yellow_wool.png",
       "color": "#f8c527",
       "entropy": 6.034869123065453,
+      "colordiff": 1.2806531001222583,
       "luminous": false,
       "powered": false,
       "directions": [

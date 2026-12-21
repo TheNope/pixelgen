@@ -1,0 +1,20 @@
+{
+  "name": "cyan_shulker_box",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "cyan_shulker_box.png",
+      "color": "#147987",
+      "entropy": 4.528740398784647,
+      "colordiff": 1.2806531001222583,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

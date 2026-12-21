@@ -1,0 +1,20 @@
+{
+  "name": "gold_ore",
+  "difficulty": "hard",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "gold_ore.png",
+      "color": "#91856a",
+      "entropy": 4.627870938414562,
+      "colordiff": 2.9464973091248057,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

@@ -9,6 +9,7 @@
       "filename": "sand.png",
       "color": "#dbcfa3",
       "entropy": 3.551573261912425,
+      "colordiff": 1.4473775388962218,
       "luminous": false,
       "powered": false,
       "directions": [

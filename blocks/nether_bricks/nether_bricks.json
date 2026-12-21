@@ -7,6 +7,7 @@
       "filename": "nether_bricks.png",
       "color": "#2c151a",
       "entropy": 4.051013033063186,
+      "colordiff": 1.2706880079291658,
       "luminous": false,
       "powered": false,
       "directions": [

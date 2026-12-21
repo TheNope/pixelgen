@@ -1,0 +1,20 @@
+{
+  "name": "blue_shulker_box",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "blue_shulker_box.png",
+      "color": "#2b2d8c",
+      "entropy": 4.7749958979907685,
+      "colordiff": 1.277322749623925,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

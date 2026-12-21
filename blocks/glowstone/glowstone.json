@@ -7,6 +7,7 @@
       "filename": "glowstone.png",
       "color": "#ab8354",
       "entropy": 4.444957949629767,
+      "colordiff": 4.198582873176094,
       "luminous": true,
       "powered": false,
       "directions": [

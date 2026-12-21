@@ -1,0 +1,51 @@
+{
+  "name": "smoker",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "smoker_top.png",
+      "color": "#555351",
+      "entropy": 4.716883198727309,
+      "colordiff": 2.3248662637014563,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top"
+      ]
+    },
+    {
+      "filename": "smoker_front.png",
+      "color": "#574b39",
+      "entropy": 5.390541567760516,
+      "colordiff": 3.8328577518160136,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "sides"
+      ]
+    },
+    {
+      "filename": "smoker_side.png",
+      "color": "#665b4b",
+      "entropy": 5.083113338942049,
+      "colordiff": 2.1840238904274636,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top"
+      ]
+    },
+    {
+      "filename": "smoker_bottom.png",
+      "color": "#6b6967",
+      "entropy": 4.1933195149578335,
+      "colordiff": 1.9885957115883628,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "bottom"
+      ]
+    }
+  ]
+}

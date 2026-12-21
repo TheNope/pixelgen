@@ -7,6 +7,7 @@
       "filename": "waxed_exposed_copper_bulb.png",
       "color": "#876b59",
       "entropy": 4.694704840654608,
+      "colordiff": 1.9475994127848462,
       "luminous": false,
       "powered": false,
       "directions": [
@@ -19,6 +20,7 @@
       "filename": "waxed_exposed_copper_bulb_powered.png",
       "color": "#886a59",
       "entropy": 4.718142340654607,
+      "colordiff": 2.138998702308926,
       "luminous": false,
       "powered": true,
       "directions": [
@@ -31,6 +33,7 @@
       "filename": "waxed_exposed_copper_bulb_lit.png",
       "color": "#c29164",
       "entropy": 5.246784087824864,
+      "colordiff": 2.5467012629354655,
       "luminous": true,
       "powered": false,
       "directions": [
@@ -43,6 +46,7 @@
       "filename": "waxed_exposed_copper_bulb_lit_powered.png",
       "color": "#c39063",
       "entropy": 5.270221587824863,
+      "colordiff": 3.3387755952056994,
       "luminous": true,
       "powered": true,
       "directions": [

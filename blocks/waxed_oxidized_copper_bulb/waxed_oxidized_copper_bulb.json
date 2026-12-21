@@ -7,6 +7,7 @@
       "filename": "waxed_oxidized_copper_bulb.png",
       "color": "#46846d",
       "entropy": 4.662389200045103,
+      "colordiff": 1.9834243496337165,
       "luminous": false,
       "powered": false,
       "directions": [
@@ -19,6 +20,7 @@
       "filename": "waxed_oxidized_copper_bulb_powered.png",
       "color": "#48826c",
       "entropy": 4.685826700045103,
+      "colordiff": 2.0731953481983387,
       "luminous": false,
       "powered": true,
       "directions": [
@@ -31,6 +33,7 @@
       "filename": "waxed_oxidized_copper_bulb_lit.png",
       "color": "#869a68",
       "entropy": 5.205715589624003,
+      "colordiff": 1.9024879442109426,
       "luminous": true,
       "powered": false,
       "directions": [
@@ -43,6 +46,7 @@
       "filename": "waxed_oxidized_copper_bulb_lit_powered.png",
       "color": "#889866",
       "entropy": 5.219593124621326,
+      "colordiff": 2.206890659124496,
       "luminous": true,
       "powered": true,
       "directions": [

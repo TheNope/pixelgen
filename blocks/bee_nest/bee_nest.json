@@ -1,0 +1,64 @@
+{
+  "name": "bee_nest",
+  "difficulty": "medium",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "bee_nest_top.png",
+      "color": "#caa04a",
+      "entropy": 3.7173052975521013,
+      "colordiff": 2.4237716570550596,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top"
+      ]
+    },
+    {
+      "filename": "bee_nest_front.png",
+      "color": "#b78d4c",
+      "entropy": 4.734306264042436,
+      "colordiff": 3.0638600090553916,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "sides"
+      ]
+    },
+    {
+      "filename": "bee_nest_front_honey.png",
+      "color": "#c2974b",
+      "entropy": 4.924607797862966,
+      "colordiff": 3.60065997312404,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "sides"
+      ]
+    },
+    {
+      "filename": "bee_nest_side.png",
+      "color": "#c4964d",
+      "entropy": 4.706546778486864,
+      "colordiff": 2.4237716570550596,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "sides"
+      ]
+    },
+    {
+      "filename": "bee_nest_bottom.png",
+      "color": "#a07f57",
+      "entropy": 3.7173052975521013,
+      "colordiff": 1.8059459757876408,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "bottom"
+      ]
+    }
+  ]
+}

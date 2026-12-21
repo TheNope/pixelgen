@@ -1,0 +1,20 @@
+{
+  "name": "mossy_cobblestone",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "mossy_cobblestone.png",
+      "color": "#6e765e",
+      "entropy": 4.5136736401221995,
+      "colordiff": 2.2474851047669127,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "sides",
+        "bottom"
+      ]
+    }
+  ]
+}

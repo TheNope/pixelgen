@@ -1,0 +1,20 @@
+{
+  "name": "deepslate_iron_ore",
+  "difficulty": "hard",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "deepslate_iron_ore.png",
+      "color": "#6a635e",
+      "entropy": 4.59495817325904,
+      "colordiff": 3.1365097332935483,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

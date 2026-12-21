@@ -1,0 +1,20 @@
+{
+  "name": "purple_glazed_terracotta",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "purple_glazed_terracotta.png",
+      "color": "#6d2f98",
+      "entropy": 4.558627903384174,
+      "colordiff": 2.3738039001575264,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

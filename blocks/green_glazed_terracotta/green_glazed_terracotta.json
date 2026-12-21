@@ -1,0 +1,20 @@
+{
+  "name": "green_glazed_terracotta",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "green_glazed_terracotta.png",
+      "color": "#758e43",
+      "entropy": 5.106406648301647,
+      "colordiff": 3.2192538153529457,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

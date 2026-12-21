@@ -1,0 +1,20 @@
+{
+  "name": "emerald_ore",
+  "difficulty": "hard",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "emerald_ore.png",
+      "color": "#6c8873",
+      "entropy": 4.518931680845177,
+      "colordiff": 4.29813895179123,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

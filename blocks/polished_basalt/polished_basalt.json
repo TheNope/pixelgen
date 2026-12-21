@@ -1,0 +1,33 @@
+{
+  "name": "polished_basalt",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "polished_basalt_top.png",
+      "color": "#636264",
+      "entropy": 3.932751853172682,
+      "colordiff": 1.912421551838045,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    },
+    {
+      "filename": "polished_basalt_side.png",
+      "color": "#58585b",
+      "entropy": 3.8610315386740917,
+      "colordiff": 1.8343825149131432,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

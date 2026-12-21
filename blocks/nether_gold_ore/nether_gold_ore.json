@@ -1,0 +1,20 @@
+{
+  "name": "nether_gold_ore",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "nether_gold_ore.png",
+      "color": "#73362a",
+      "entropy": 4.547271412008072,
+      "colordiff": 4.551550087546303,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

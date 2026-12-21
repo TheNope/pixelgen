@@ -1,0 +1,20 @@
+{
+  "name": "deepslate_emerald_ore",
+  "difficulty": "hard",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "deepslate_emerald_ore.png",
+      "color": "#4e6857",
+      "entropy": 4.688268839008478,
+      "colordiff": 4.29813895179123,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

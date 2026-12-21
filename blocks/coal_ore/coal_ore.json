@@ -1,0 +1,20 @@
+{
+  "name": "coal_ore",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "coal_ore.png",
+      "color": "#696969",
+      "entropy": 4.3563022927450366,
+      "colordiff": 2.2888262611764447,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

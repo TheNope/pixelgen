@@ -7,6 +7,7 @@
       "filename": "purpur_pillar.png",
       "color": "#ab81ab",
       "entropy": 4.2981212148079,
+      "colordiff": 1.5854839754880496,
       "luminous": false,
       "powered": false,
       "directions": [
@@ -19,6 +20,7 @@
       "filename": "purpur_pillar_top.png",
       "color": "#ab80ab",
       "entropy": 4.224415983662065,
+      "colordiff": 1.5854839754880496,
       "luminous": false,
       "powered": false,
       "directions": [

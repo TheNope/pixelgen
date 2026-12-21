@@ -7,6 +7,7 @@
       "filename": "warped_stem.png",
       "color": "#393b4d",
       "entropy": 4.256436174647708,
+      "colordiff": 1.4028509589497775,
       "luminous": false,
       "powered": false,
       "directions": [
@@ -19,6 +20,7 @@
       "filename": "warped_stem_top.png",
       "color": "#356d6e",
       "entropy": 4.574015330376062,
+      "colordiff": 1.709844979329221,
       "luminous": false,
       "powered": false,
       "directions": [

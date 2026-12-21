@@ -1,0 +1,53 @@
+{
+  "name": "loom",
+  "difficulty": "easy",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "loom_top.png",
+      "color": "#8e775b",
+      "entropy": 4.903390083077965,
+      "colordiff": 3.400190393374982,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top"
+      ]
+    },
+    {
+      "filename": "loom_front.png",
+      "color": "#947652",
+      "entropy": 5.192738345991391,
+      "colordiff": 2.7536183184717666,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "sides"
+      ]
+    },
+    {
+      "filename": "loom_side.png",
+      "color": "#916548",
+      "entropy": 4.264556047191724,
+      "colordiff": 2.218413668219175,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "sides"
+      ]
+    },
+    {
+      "filename": "loom_bottom.png",
+      "color": "#4c3c24",
+      "entropy": 2.9240328839164436,
+      "colordiff": 1.5527981085576728,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "bottom"
+      ]
+    }
+  ]
+}

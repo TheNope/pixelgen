@@ -1,0 +1,20 @@
+{
+  "name": "deepslate_copper_ore",
+  "difficulty": "hard",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "deepslate_copper_ore.png",
+      "color": "#5c5d59",
+      "entropy": 4.6507216226044354,
+      "colordiff": 2.3492076545335823,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

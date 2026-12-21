@@ -1,0 +1,53 @@
+{
+  "name": "smithing_table",
+  "difficulty": "easy",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "smithing_table_top.png",
+      "color": "#393a46",
+      "entropy": 4.172174513317485,
+      "colordiff": 1.4933173953629397,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top"
+      ]
+    },
+    {
+      "filename": "smithing_table_front.png",
+      "color": "#382526",
+      "entropy": 4.976842375391689,
+      "colordiff": 1.9526773687492502,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "sides"
+      ]
+    },
+    {
+      "filename": "smithing_table_side.png",
+      "color": "#372323",
+      "entropy": 4.9720205587421775,
+      "colordiff": 2.0199082649623503,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "sides"
+      ]
+    },
+    {
+      "filename": "smithing_table_bottom.png",
+      "color": "#401c17",
+      "entropy": 3.4748444184542144,
+      "colordiff": 1.1752038156058402,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "bottom"
+      ]
+    }
+  ]
+}

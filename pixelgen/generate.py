@@ -4,28 +4,45 @@ from pathlib import Path
 
 from PIL import Image
 
-from pixelgen.common import BLOCKS
-from pixelgen.common.blocks import Block, RGBColor, Texture
-from pixelgen.common.texture_tree import TEXTURE_TREE
+from pixelgen.common import BLOCKS, TEXTURE_TREE
+from pixelgen.common.blocks import Block, Luminous, Powered, RGBColor, Texture
+from pixelgen.config import ProgramConfig
 
 
+def condition(config: ProgramConfig, texture_block_mapping: tuple[Texture, int]) -> bool:
+    texture, block_index = texture_block_mapping
+    block = BLOCKS[block_index]
 
-def find_best_texture_match(color: RGBColor) -> tuple[Block, Texture]:
+    allowed = True
+    allowed = allowed and not any(map(lambda v: v in config.excluded_categories, block.categories))
+    allowed = allowed and block.difficulty not in config.excluded_difficulties
+    allowed = allowed and any(map(lambda v: v in config.allowed_directions, texture.directions))
+
+    allowed = allowed and (config.luminous is Luminous.EITHER or config.luminous == texture.luminous)
+    allowed = allowed and (config.powered is Powered.EITHER or config.powered == texture.powered)
+
+    return allowed
+
+
+def find_best_texture_match(config: ProgramConfig, color: RGBColor) -> tuple[Block, Texture]:
     if TEXTURE_TREE is None:
         raise ValueError("No blocks found")
 
-    best_texture = TEXTURE_TREE.find_nearest_texture(color)
+    match = TEXTURE_TREE.find_nearest_texture(config, color, condition)
 
-    if best_texture is None:
-        raise ValueError("No blocks found")
+    if match is None:
+        raise ValueError("No texture fulfills the condition")
+    
+    best_texture, block_index = match
+    best_block = BLOCKS[block_index]
 
-    best_block = BLOCKS[best_texture[1]]
-
-    return best_block, best_texture[0]
+    return best_block, best_texture
 
 
 def generate_pixelart(
-    logger: Logger, image_path: Path
+    logger: Logger, 
+    config: ProgramConfig, 
+    image_path: Path
 ) -> list[list[tuple[Block, Texture]]]:
     result: list[list[tuple[Block, Texture]]] = []
 
@@ -44,7 +61,7 @@ def generate_pixelart(
 
                 pixel_color = RGBColor(pixel[0], pixel[1], pixel[2])  # type: ignore
 
-                row.append(find_best_texture_match(pixel_color))
+                row.append(find_best_texture_match(config, pixel_color))
             logger.info(
                 f"Generating pixel art: {round((x * height + y) / total_pixels * 100)} %"
             )
@@ -79,6 +96,18 @@ def create_output(logger, composition: list[list[tuple[Block, Texture]]]):
 
     output_image.save("output.png")
 
+    inversed_composition: list[list[str]] = [[""] * width for i in range(height)]
+
+    for row_index, row in enumerate(composition):
+        for block_index, block in enumerate(row):
+            inversed_composition[height - block_index - 1][row_index] = block[0].name
+
+    output = {
+        "requirements": dict(sorted(requirements.items(), key=lambda item: item[1], reverse=True)),
+        "composition:": inversed_composition
+    }
+
+    output_json_str = json.dumps(output, indent=2)
+
     with open("output.json", "wt") as output_json:
-        json_str = json.dumps(requirements, indent=2)
-        output_json.write(json_str)
+        output_json.write(output_json_str)

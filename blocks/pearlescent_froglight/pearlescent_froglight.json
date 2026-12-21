@@ -7,6 +7,7 @@
       "filename": "pearlescent_froglight_side.png",
       "color": "#ebe0e4",
       "entropy": 4.2287543212368846,
+      "colordiff": 1.9731219352793257,
       "luminous": true,
       "powered": false,
       "directions": [
@@ -19,6 +20,7 @@
       "filename": "pearlescent_froglight_top.png",
       "color": "#f5f0ef",
       "entropy": 3.5605326986955426,
+      "colordiff": 1.723254063816199,
       "luminous": true,
       "powered": false,
       "directions": [

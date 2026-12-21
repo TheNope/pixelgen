@@ -9,6 +9,7 @@
       "filename": "red_wool.png",
       "color": "#a02722",
       "entropy": 5.288445573262222,
+      "colordiff": 1.2125048605351703,
       "luminous": false,
       "powered": false,
       "directions": [

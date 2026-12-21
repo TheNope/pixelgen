@@ -1,0 +1,20 @@
+{
+  "name": "sticky_piston",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "piston_top_sticky.png",
+      "color": "#7a955b",
+      "entropy": 5.142818640909276,
+      "colordiff": 3.3913481661005354,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "potent_sulfur",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "potent_sulfur.png",
+      "color": "#d3d061",
+      "entropy": 4.032174801030213,
+      "colordiff": 1.3456056629634423,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "shroomlight",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "shroomlight.png",
+      "color": "#f09246",
+      "entropy": 4.115021795886687,
+      "colordiff": 3.1365097332935474,
+      "luminous": true,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

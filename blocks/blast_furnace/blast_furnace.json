@@ -1,0 +1,41 @@
+{
+  "name": "blast_furnace",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "blast_furnace_top.png",
+      "color": "#505051",
+      "entropy": 4.028537929657146,
+      "colordiff": 1.5050284097311262,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom"
+      ]
+    },
+    {
+      "filename": "blast_furnace_front.png",
+      "color": "#6b6b6b",
+      "entropy": 5.310217968359665,
+      "colordiff": 4.080029398863212,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "sides"
+      ]
+    },
+    {
+      "filename": "blast_furnace_side.png",
+      "color": "#6b6b6b",
+      "entropy": 5.1290721750621735,
+      "colordiff": 2.8336302464930148,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top"
+      ]
+    }
+  ]
+}

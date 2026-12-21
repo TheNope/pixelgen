@@ -1,0 +1,20 @@
+{
+  "name": "red_glazed_terracotta",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "red_glazed_terracotta.png",
+      "color": "#b53b35",
+      "entropy": 4.552341296545964,
+      "colordiff": 2.0357489528073103,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

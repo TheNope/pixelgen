@@ -1,0 +1,33 @@
+{
+  "name": "poplar_log",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "poplar_log.png",
+      "color": "#4f3c2a",
+      "entropy": 4.223859675960258,
+      "colordiff": 1.297435554122262,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    },
+    {
+      "filename": "poplar_log_top.png",
+      "color": "#887a6e",
+      "entropy": 4.464997818876155,
+      "colordiff": 2.3007770869750095,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

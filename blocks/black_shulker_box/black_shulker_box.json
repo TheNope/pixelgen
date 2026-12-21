@@ -1,0 +1,20 @@
+{
+  "name": "black_shulker_box",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "black_shulker_box.png",
+      "color": "#19191d",
+      "entropy": 4.430286936087732,
+      "colordiff": 1.1509761626450843,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

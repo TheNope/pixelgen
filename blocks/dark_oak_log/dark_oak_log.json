@@ -9,6 +9,7 @@
       "filename": "dark_oak_log.png",
       "color": "#3c2e1a",
       "entropy": 3.8353282241837663,
+      "colordiff": 1.317865056107516,
       "luminous": false,
       "powered": false,
       "directions": [
@@ -21,6 +22,7 @@
       "filename": "dark_oak_log_top.png",
       "color": "#432d16",
       "entropy": 4.449890668816125,
+      "colordiff": 1.2156662120163868,
       "luminous": false,
       "powered": false,
       "directions": [

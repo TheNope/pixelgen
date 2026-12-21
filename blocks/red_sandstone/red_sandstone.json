@@ -7,6 +7,7 @@
       "filename": "red_sandstone.png",
       "color": "#ba631d",
       "entropy": 4.196709325104318,
+      "colordiff": 1.4398594890468788,
       "luminous": false,
       "powered": false,
       "directions": [
@@ -17,6 +18,7 @@
       "filename": "red_sandstone_top.png",
       "color": "#b5611f",
       "entropy": 3.410014637693565,
+      "colordiff": 1.2477366321194021,
       "luminous": false,
       "powered": false,
       "directions": [
@@ -27,6 +29,7 @@
       "filename": "red_sandstone_bottom.png",
       "color": "#b9621c",
       "entropy": 4.041758115676186,
+      "colordiff": 1.3739302000671343,
       "luminous": false,
       "powered": false,
       "directions": [

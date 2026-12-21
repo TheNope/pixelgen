@@ -1,0 +1,46 @@
+{
+  "name": "piston",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "piston_top.png",
+      "color": "#997f55",
+      "entropy": 4.220528393446948,
+      "colordiff": 3.0638600090553907,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    },
+    {
+      "filename": "piston_side.png",
+      "color": "#6d6860",
+      "entropy": 5.321622924166131,
+      "colordiff": 3.4357904468322533,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    },
+    {
+      "filename": "piston_bottom.png",
+      "color": "#616060",
+      "entropy": 4.344124296067906,
+      "colordiff": 2.1501672218720977,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

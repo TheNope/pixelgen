@@ -9,6 +9,7 @@
       "filename": "white_wool.png",
       "color": "#e9ecec",
       "entropy": 6.409051922543086,
+      "colordiff": 1.3847049465234702,
       "luminous": false,
       "powered": false,
       "directions": [

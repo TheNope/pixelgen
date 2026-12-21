@@ -9,6 +9,7 @@
       "filename": "cherry_log.png",
       "color": "#36212c",
       "entropy": 3.727906608814774,
+      "colordiff": 1.335135158120485,
       "luminous": false,
       "powered": false,
       "directions": [
@@ -21,6 +22,7 @@
       "filename": "cherry_log_top.png",
       "color": "#b98d89",
       "entropy": 4.4200240355589795,
+      "colordiff": 3.913538091229416,
       "luminous": false,
       "powered": false,
       "directions": [

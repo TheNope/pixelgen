@@ -1,0 +1,20 @@
+{
+  "name": "packed_mud",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "packed_mud.png",
+      "color": "#8e6a4f",
+      "entropy": 3.7509731840479024,
+      "colordiff": 1.342106402711167,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

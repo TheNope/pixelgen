@@ -9,6 +9,7 @@
       "filename": "stripped_acacia_log.png",
       "color": "#ae5c3b",
       "entropy": 5.142909939084251,
+      "colordiff": 1.1875082203063165,
       "luminous": false,
       "powered": false,
       "directions": [
@@ -21,6 +22,7 @@
       "filename": "stripped_acacia_log_top.png",
       "color": "#a65b33",
       "entropy": 4.14690531892508,
+      "colordiff": 1.31443793556572,
       "luminous": false,
       "powered": false,
       "directions": [

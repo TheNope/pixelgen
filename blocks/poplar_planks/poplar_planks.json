@@ -1,0 +1,20 @@
+{
+  "name": "poplar_planks",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "poplar_planks.png",
+      "color": "#95897f",
+      "entropy": 4.307746931113241,
+      "colordiff": 1.4972109064847616,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

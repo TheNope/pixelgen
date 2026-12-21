@@ -1,0 +1,20 @@
+{
+  "name": "copper_ore",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "copper_ore.png",
+      "color": "#7c7d78",
+      "entropy": 4.704006174724226,
+      "colordiff": 1.8391652816214588,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

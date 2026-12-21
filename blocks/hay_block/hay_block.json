@@ -9,6 +9,7 @@
       "filename": "hay_block_top.png",
       "color": "#a58b0c",
       "entropy": 3.331213280390705,
+      "colordiff": 1.377512434179708,
       "luminous": false,
       "powered": false,
       "directions": [
@@ -21,6 +22,7 @@
       "filename": "hay_block_side.png",
       "color": "#a68826",
       "entropy": 4.308787774320159,
+      "colordiff": 1.7595279700675708,
       "luminous": false,
       "powered": false,
       "directions": [

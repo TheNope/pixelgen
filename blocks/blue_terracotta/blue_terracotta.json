@@ -7,6 +7,7 @@
       "filename": "blue_terracotta.png",
       "color": "#4a3b5b",
       "entropy": 3.8671532696039854,
+      "colordiff": 1.045260611316585,
       "luminous": false,
       "powered": false,
       "directions": [

@@ -1,0 +1,33 @@
+{
+  "name": "basalt",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "basalt_top.png",
+      "color": "#505156",
+      "entropy": 4.10983123048271,
+      "colordiff": 2.1613940564913277,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    },
+    {
+      "filename": "basalt_side.png",
+      "color": "#49484d",
+      "entropy": 3.647568646361834,
+      "colordiff": 1.52078608375595,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

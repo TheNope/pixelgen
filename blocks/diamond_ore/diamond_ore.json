@@ -1,0 +1,20 @@
+{
+  "name": "diamond_ore",
+  "difficulty": "hard",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "diamond_ore.png",
+      "color": "#798d8c",
+      "entropy": 4.447052268495237,
+      "colordiff": 2.8707638537596876,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

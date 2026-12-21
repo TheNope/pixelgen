@@ -9,6 +9,7 @@
       "filename": "blue_wool.png",
       "color": "#35399d",
       "entropy": 5.861183125997608,
+      "colordiff": 1.2444918812074097,
       "luminous": false,
       "powered": false,
       "directions": [

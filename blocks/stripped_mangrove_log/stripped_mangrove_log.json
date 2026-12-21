@@ -9,6 +9,7 @@
       "filename": "stripped_mangrove_log.png",
       "color": "#77362f",
       "entropy": 3.278634126458321,
+      "colordiff": 1.1390502860375664,
       "luminous": false,
       "powered": false,
       "directions": [
@@ -21,6 +22,7 @@
       "filename": "stripped_mangrove_log_top.png",
       "color": "#6d2b2b",
       "entropy": 3.969036918722538,
+      "colordiff": 1.277322749623925,
       "luminous": false,
       "powered": false,
       "directions": [

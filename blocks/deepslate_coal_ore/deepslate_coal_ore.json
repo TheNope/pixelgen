@@ -1,0 +1,20 @@
+{
+  "name": "deepslate_coal_ore",
+  "difficulty": "hard",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "deepslate_coal_ore.png",
+      "color": "#4a4a4c",
+      "entropy": 4.468152337023253,
+      "colordiff": 2.3799930947085226,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "honeycomb_block",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "honeycomb_block.png",
+      "color": "#e5941d",
+      "entropy": 3.827239287897283,
+      "colordiff": 2.1613940564913277,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

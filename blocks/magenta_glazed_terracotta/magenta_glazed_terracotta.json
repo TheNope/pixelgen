@@ -1,0 +1,20 @@
+{
+  "name": "magenta_glazed_terracotta",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "magenta_glazed_terracotta.png",
+      "color": "#d064bf",
+      "entropy": 4.6446399130209315,
+      "colordiff": 2.0570632802893045,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

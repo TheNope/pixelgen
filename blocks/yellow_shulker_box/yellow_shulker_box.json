@@ -1,0 +1,20 @@
+{
+  "name": "yellow_shulker_box",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "yellow_shulker_box.png",
+      "color": "#f8bc1d",
+      "entropy": 4.669415095792004,
+      "colordiff": 1.2251998078346975,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

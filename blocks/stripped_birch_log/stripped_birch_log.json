@@ -9,6 +9,7 @@
       "filename": "stripped_birch_log.png",
       "color": "#c4b076",
       "entropy": 5.628422325167788,
+      "colordiff": 1.3561582804457077,
       "luminous": false,
       "powered": false,
       "directions": [
@@ -21,6 +22,7 @@
       "filename": "stripped_birch_log_top.png",
       "color": "#bfab74",
       "entropy": 4.20310019734295,
+      "colordiff": 1.5327125152922785,
       "luminous": false,
       "powered": false,
       "directions": [

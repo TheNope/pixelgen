@@ -1,0 +1,20 @@
+{
+  "name": "light_gray_glazed_terracotta",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "light_gray_glazed_terracotta.png",
+      "color": "#90a6a7",
+      "entropy": 4.832642360609931,
+      "colordiff": 2.9388349150066437,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

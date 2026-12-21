@@ -9,6 +9,7 @@
       "filename": "birch_log.png",
       "color": "#d8d7d2",
       "entropy": 4.21311499226417,
+      "colordiff": 4.985851675533923,
       "luminous": false,
       "powered": false,
       "directions": [
@@ -21,6 +22,7 @@
       "filename": "birch_log_top.png",
       "color": "#c1b387",
       "entropy": 4.457729438243691,
+      "colordiff": 4.01678091350602,
       "luminous": false,
       "powered": false,
       "directions": [

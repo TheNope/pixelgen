@@ -1,0 +1,20 @@
+{
+  "name": "sulfur_bricks",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "sulfur_bricks.png",
+      "color": "#baa75b",
+      "entropy": 4.627553889254315,
+      "colordiff": 1.7872336083502551,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

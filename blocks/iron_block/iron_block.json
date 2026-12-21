@@ -7,6 +7,7 @@
       "filename": "iron_block.png",
       "color": "#dcdcdc",
       "entropy": 4.4784740280185655,
+      "colordiff": 1.6702405218905299,
       "luminous": false,
       "powered": false,
       "directions": [

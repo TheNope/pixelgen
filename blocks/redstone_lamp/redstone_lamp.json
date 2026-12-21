@@ -7,6 +7,7 @@
       "filename": "redstone_lamp.png",
       "color": "#5f361e",
       "entropy": 4.145311340715223,
+      "colordiff": 1.9024879442109424,
       "luminous": false,
       "powered": false,
       "directions": [
@@ -19,6 +20,7 @@
       "filename": "redstone_lamp_on.png",
       "color": "#8e653c",
       "entropy": 3.903155586270726,
+      "colordiff": 3.9959167240806,
       "luminous": true,
       "powered": true,
       "directions": [

@@ -1,0 +1,20 @@
+{
+  "name": "chiseled_sulfur",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "chiseled_sulfur.png",
+      "color": "#bba95b",
+      "entropy": 4.819770196878749,
+      "colordiff": 1.7872336083502551,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

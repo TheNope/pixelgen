@@ -1,0 +1,20 @@
+{
+  "name": "sulfur",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "sulfur.png",
+      "color": "#bdaf65",
+      "entropy": 3.632783486730688,
+      "colordiff": 1.5128867311125591,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

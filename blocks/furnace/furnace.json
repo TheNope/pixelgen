@@ -1,0 +1,41 @@
+{
+  "name": "furnace",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "furnace_top.png",
+      "color": "#6e6d6d",
+      "entropy": 4.341429819233516,
+      "colordiff": 1.95267736874925,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom"
+      ]
+    },
+    {
+      "filename": "furnace_front.png",
+      "color": "#5b5b5b",
+      "entropy": 5.075970125228622,
+      "colordiff": 4.080029398863212,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "sides"
+      ]
+    },
+    {
+      "filename": "furnace_side.png",
+      "color": "#787878",
+      "entropy": 4.961915121128031,
+      "colordiff": 2.9311924470168518,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top"
+      ]
+    }
+  ]
+}

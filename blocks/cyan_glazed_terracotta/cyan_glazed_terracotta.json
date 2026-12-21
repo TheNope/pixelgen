@@ -1,0 +1,20 @@
+{
+  "name": "cyan_glazed_terracotta",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "cyan_glazed_terracotta.png",
+      "color": "#34767d",
+      "entropy": 5.145744636627187,
+      "colordiff": 3.4717632334778283,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "honey_block",
+  "difficulty": "medium",
+  "categories": [
+    "transparent"
+  ],
+  "textures": [
+    {
+      "filename": "honey_block_top.png",
+      "color": "#fbb934",
+      "entropy": 3.890077451235337,
+      "colordiff": 1.70096360633303,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top"
+      ]
+    },
+    {
+      "filename": "honey_block_side.png",
+      "color": "#fabc39",
+      "entropy": 3.966364293895217,
+      "colordiff": 1.70096360633303,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "sides"
+      ]
+    },
+    {
+      "filename": "honey_block_bottom.png",
+      "color": "#f19211",
+      "entropy": 3.79778913740033,
+      "colordiff": 1.477844339038271,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "bottom"
+      ]
+    }
+  ]
+}

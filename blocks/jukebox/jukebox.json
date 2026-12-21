@@ -1,0 +1,32 @@
+{
+  "name": "jukebox",
+  "difficulty": "easy",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "jukebox_top.png",
+      "color": "#5d402f",
+      "entropy": 3.9952293836828665,
+      "colordiff": 1.8729956368968852,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top"
+      ]
+    },
+    {
+      "filename": "jukebox_side.png",
+      "color": "#583a28",
+      "entropy": 3.7694979692981225,
+      "colordiff": 1.6529342708877584,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "sides",
+        "bottom"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "mossy_stone_bricks",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "mossy_stone_bricks.png",
+      "color": "#737969",
+      "entropy": 4.860807015335222,
+      "colordiff": 1.8343825149131434,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "sides",
+        "bottom"
+      ]
+    }
+  ]
+}

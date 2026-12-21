@@ -1,0 +1,20 @@
+{
+  "name": "chiseled_cinnabar",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "chiseled_cinnabar.png",
+      "color": "#923736",
+      "entropy": 4.946491340615648,
+      "colordiff": 1.7733266825199083,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

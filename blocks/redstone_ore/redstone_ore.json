@@ -1,0 +1,20 @@
+{
+  "name": "redstone_ore",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "redstone_ore.png",
+      "color": "#8c6d6d",
+      "entropy": 4.470504687451155,
+      "colordiff": 2.6343844670501597,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

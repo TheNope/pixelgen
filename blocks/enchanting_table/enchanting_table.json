@@ -1,0 +1,29 @@
+{
+  "name": "enchanting_table",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "enchanting_table_top.png",
+      "color": "#804b55",
+      "entropy": 4.404706037538966,
+      "colordiff": 4.908561162190807,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top"
+      ]
+    },
+    {
+      "filename": "enchanting_table_bottom.png",
+      "color": "#0f0a18",
+      "entropy": 3.761517045954449,
+      "colordiff": 1.6020840207069873,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "bottom"
+      ]
+    }
+  ]
+}

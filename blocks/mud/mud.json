@@ -1,0 +1,20 @@
+{
+  "name": "mud",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "mud.png",
+      "color": "#3c393c",
+      "entropy": 3.991559399921507,
+      "colordiff": 1.2125048605351705,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

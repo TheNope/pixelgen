@@ -1,0 +1,33 @@
+{
+  "name": "stripped_poplar_log",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "stripped_poplar_log.png",
+      "color": "#a4988b",
+      "entropy": 3.541680632367155,
+      "colordiff": 1.1390502860375664,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    },
+    {
+      "filename": "stripped_poplar_log_top.png",
+      "color": "#978b81",
+      "entropy": 3.8142071258134274,
+      "colordiff": 1.4065085978602263,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

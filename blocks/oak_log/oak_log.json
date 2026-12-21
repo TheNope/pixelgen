@@ -9,6 +9,7 @@
       "filename": "oak_log.png",
       "color": "#6d5532",
       "entropy": 3.8353282241837663,
+      "colordiff": 1.7825858904494127,
       "luminous": false,
       "powered": false,
       "directions": [
@@ -21,6 +22,7 @@
       "filename": "oak_log_top.png",
       "color": "#977949",
       "entropy": 4.299857555178316,
+      "colordiff": 2.041056740162902,
       "luminous": false,
       "powered": false,
       "directions": [

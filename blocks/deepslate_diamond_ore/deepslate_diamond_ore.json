@@ -1,0 +1,20 @@
+{
+  "name": "deepslate_diamond_ore",
+  "difficulty": "hard",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "deepslate_diamond_ore.png",
+      "color": "#536a6a",
+      "entropy": 4.729057105368342,
+      "colordiff": 4.354464368281592,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

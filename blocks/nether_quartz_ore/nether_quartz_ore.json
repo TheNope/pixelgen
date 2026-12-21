@@ -1,0 +1,20 @@
+{
+  "name": "nether_quartz_ore",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "nether_quartz_ore.png",
+      "color": "#75413e",
+      "entropy": 4.767254528848386,
+      "colordiff": 4.480992103541357,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

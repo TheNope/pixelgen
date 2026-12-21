@@ -7,6 +7,7 @@
       "filename": "light_blue_concrete.png",
       "color": "#2389c6",
       "entropy": 3.2865026224674776,
+      "colordiff": 1.0237118288771148,
       "luminous": false,
       "powered": false,
       "directions": [

@@ -1,0 +1,20 @@
+{
+  "name": "iron_ore",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "iron_ore.png",
+      "color": "#88817a",
+      "entropy": 4.25222875271595,
+      "colordiff": 2.111330547837969,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

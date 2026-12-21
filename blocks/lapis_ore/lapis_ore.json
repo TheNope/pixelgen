@@ -1,0 +1,20 @@
+{
+  "name": "lapis_ore",
+  "difficulty": "hard",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "lapis_ore.png",
+      "color": "#6b758d",
+      "entropy": 4.807196339367451,
+      "colordiff": 2.041056740162902,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

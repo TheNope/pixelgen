@@ -7,6 +7,7 @@
       "filename": "ancient_debris_side.png",
       "color": "#5f3f37",
       "entropy": 4.137999992221374,
+      "colordiff": 2.2888262611764447,
       "luminous": false,
       "powered": false,
       "directions": [
@@ -17,6 +18,7 @@
       "filename": "ancient_debris_top.png",
       "color": "#5e423a",
       "entropy": 4.311132517345492,
+      "colordiff": 2.2888262611764447,
       "luminous": false,
       "powered": false,
       "directions": [

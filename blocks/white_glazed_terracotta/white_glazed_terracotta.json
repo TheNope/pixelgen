@@ -1,0 +1,20 @@
+{
+  "name": "white_glazed_terracotta",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "white_glazed_terracotta.png",
+      "color": "#bcd4ca",
+      "entropy": 4.4197551968032975,
+      "colordiff": 2.739315319269414,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

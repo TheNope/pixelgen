@@ -9,6 +9,7 @@
       "filename": "acacia_log.png",
       "color": "#676056",
       "entropy": 3.8353282241837663,
+      "colordiff": 1.5690559321727007,
       "luminous": false,
       "powered": false,
       "directions": [
@@ -21,6 +22,7 @@
       "filename": "acacia_log_top.png",
       "color": "#965837",
       "entropy": 4.50754092650142,
+      "colordiff": 1.5731469156043847,
       "luminous": false,
       "powered": false,
       "directions": [

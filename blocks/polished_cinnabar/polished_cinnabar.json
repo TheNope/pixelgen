@@ -1,0 +1,20 @@
+{
+  "name": "polished_cinnabar",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "polished_cinnabar.png",
+      "color": "#983937",
+      "entropy": 4.957373602959602,
+      "colordiff": 1.7733266825199083,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

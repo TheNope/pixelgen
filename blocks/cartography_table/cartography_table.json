@@ -1,0 +1,53 @@
+{
+  "name": "cartography_table",
+  "difficulty": "easy",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "cartography_table_top.png",
+      "color": "#675743",
+      "entropy": 5.65002011346089,
+      "colordiff": 5.679135777157795,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top"
+      ]
+    },
+    {
+      "filename": "cartography_table_side1.png",
+      "color": "#463222",
+      "entropy": 5.038881806771346,
+      "colordiff": 4.198582873176093,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "sides"
+      ]
+    },
+    {
+      "filename": "cartography_table_side2.png",
+      "color": "#513d2a",
+      "entropy": 5.491090122735994,
+      "colordiff": 4.683804545452429,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "sides"
+      ]
+    },
+    {
+      "filename": "cartography_table_side3.png",
+      "color": "#432b14",
+      "entropy": 4.463858000325253,
+      "colordiff": 1.3919350136889037,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "sides"
+      ]
+    }
+  ]
+}

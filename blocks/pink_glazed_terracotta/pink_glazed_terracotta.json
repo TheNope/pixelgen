@@ -1,0 +1,20 @@
+{
+  "name": "pink_glazed_terracotta",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "pink_glazed_terracotta.png",
+      "color": "#eb9ab5",
+      "entropy": 3.676339997105918,
+      "colordiff": 1.5568467031326687,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

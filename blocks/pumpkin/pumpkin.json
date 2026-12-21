@@ -1,0 +1,30 @@
+{
+  "name": "pumpkin",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "pumpkin_side.png",
+      "color": "#c37218",
+      "entropy": 3.6075124338831928,
+      "colordiff": 2.004190837596565,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "sides"
+      ]
+    },
+    {
+      "filename": "pumpkin_top.png",
+      "color": "#c67618",
+      "entropy": 3.8476467009919664,
+      "colordiff": 2.247485104766912,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom"
+      ]
+    }
+  ]
+}

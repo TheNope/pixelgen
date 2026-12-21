@@ -9,6 +9,7 @@
       "filename": "red_sand.png",
       "color": "#be6621",
       "entropy": 3.551573261912425,
+      "colordiff": 1.3351351581204853,
       "luminous": false,
       "powered": false,
       "directions": [

@@ -1,0 +1,20 @@
+{
+  "name": "yellow_glazed_terracotta",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "yellow_glazed_terracotta.png",
+      "color": "#eac058",
+      "entropy": 4.633865697364506,
+      "colordiff": 2.5666732094046667,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

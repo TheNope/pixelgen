@@ -1,0 +1,20 @@
+{
+  "name": "moss_block",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "moss_block.png",
+      "color": "#596d2d",
+      "entropy": 3.946623552870145,
+      "colordiff": 1.321301112145535,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "sides",
+        "bottom"
+      ]
+    }
+  ]
+}

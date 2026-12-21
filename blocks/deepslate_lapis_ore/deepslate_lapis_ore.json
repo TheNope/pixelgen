@@ -1,0 +1,20 @@
+{
+  "name": "deepslate_lapis_ore",
+  "difficulty": "hard",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "deepslate_lapis_ore.png",
+      "color": "#4f5a73",
+      "entropy": 4.612928302884529,
+      "colordiff": 2.48124371582435,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "muddy_mangrove_roots",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "muddy_mangrove_roots_top.png",
+      "color": "#463a2d",
+      "entropy": 4.5913638709364655,
+      "colordiff": 1.277322749623925,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom"
+      ]
+    },
+    {
+      "filename": "muddy_mangrove_roots_side.png",
+      "color": "#443a30",
+      "entropy": 4.7377333786124085,
+      "colordiff": 1.234808168788642,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "sides"
+      ]
+    }
+  ]
+}

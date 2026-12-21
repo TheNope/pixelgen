@@ -1,19 +1,24 @@
+from cmath import inf
 from dataclasses import dataclass
-from pixelgen.common import TEXTURES_BLOCK_INDEX_MAPPING
+from typing import Callable
 from pixelgen.common.blocks import RGBColor, Texture
-
-MIN_ENTROPY = min(TEXTURES_BLOCK_INDEX_MAPPING, key=lambda texture: texture[0].entropy)[0].entropy
+from pixelgen.config import ProgramConfig
 
 
 @dataclass
 class TextureNode:
     texture: tuple[Texture, int]
+    min_entropy: float
+    min_colordiff: float
     leftChild: "TextureNode | None"
     rightChild: "TextureNode | None"
 
     @staticmethod
     def build_texture_tree(
-        textures: list[tuple[Texture, int]], depth: int
+        textures: list[tuple[Texture, int]],
+        depth: int,
+        min_entropy: float,
+        min_colordiff: float
     ) -> "TextureNode | None":
         if not textures:
             return None
@@ -26,26 +31,53 @@ class TextureNode:
 
         return TextureNode(
             texture=median,
+            min_entropy=min_entropy,
+            min_colordiff=min_colordiff,
             leftChild=TextureNode.build_texture_tree(
-                sorted_textures[:median_index], depth + 1
+                sorted_textures[:median_index], depth + 1, min_entropy, min_colordiff
             ),
             rightChild=TextureNode.build_texture_tree(
-                sorted_textures[median_index + 1 :], depth + 1
+                sorted_textures[median_index + 1 :], depth + 1, min_entropy, min_colordiff
             ),
         )
 
+    def _lower_bound_score(
+            self,
+            consider_entropy: bool,
+            consider_colordiff: bool,
+            color: RGBColor,
+            axis: int
+        ) -> float:
+        min_entropy = 1
+        if consider_entropy:
+            min_entropy = self.min_entropy
+
+        min_colordiff = 1
+        if consider_colordiff:
+            min_colordiff = self.min_colordiff
+
+        node_color = self.texture[0].color
+        plane_dist = abs(color[axis] - node_color[axis])
+        return min_entropy * min_colordiff * plane_dist
+
     def find_nearest_texture(
         self,
+        config: ProgramConfig,
         color: RGBColor,
+        condition: Callable[[ProgramConfig, tuple[Texture, int]], bool],
         depth: int = 0,
         best_texture: tuple[Texture, int] | None = None,
-        best_texture_score: float = 99999,
-    ) -> tuple[Texture, int]:
+        best_texture_score: float = inf,
+    ) -> tuple[Texture, int] | None:
         node_texture = self.texture
         node_color = node_texture[0].color
-        node_score = node_texture[0].calculate_score(color)
+        node_score = node_texture[0].calculate_score(
+            config.entropy,
+            config.colordiff,
+            color
+        )
 
-        if node_score < best_texture_score:
+        if node_score < best_texture_score and condition(config, node_texture):
             best_texture = node_texture
             best_texture_score = node_score
 
@@ -60,26 +92,44 @@ class TextureNode:
 
         if near_child is not None:
             best_texture = near_child.find_nearest_texture(
-                color, depth + 1, best_texture, best_texture_score
+                config,
+                color,
+                condition,
+                depth + 1,
+                best_texture,
+                best_texture_score
             )
-            best_texture_score = best_texture[0].calculate_score(color)
+            if best_texture is not None:
+                best_texture_score = best_texture[0].calculate_score(
+                    config.entropy,
+                    config.colordiff,
+                    color
+                )
 
-        plane_dist = abs(color[axis] - node_color[axis])
-        lower_bound_score = MIN_ENTROPY * plane_dist
+        lower_bound_score = self._lower_bound_score(
+            config.entropy,
+            config.colordiff,
+            color,
+            axis
+        )
 
         if far_child is not None and lower_bound_score < best_texture_score:
             candidate = far_child.find_nearest_texture(
-                color, depth + 1, best_texture, best_texture_score
+                config,
+                color,
+                condition,
+                depth + 1,
+                best_texture,
+                best_texture_score
             )
-            candidate_score = candidate[0].calculate_score(color)
-            if candidate_score < best_texture_score:
-                best_texture = candidate
-                best_texture_score = candidate_score
-
-        if best_texture is None:
-            raise ValueError("No blocks found")
+            if candidate is not None:
+                candidate_score = candidate[0].calculate_score(
+                    config.entropy,
+                    config.colordiff,
+                    color
+                )
+                if candidate_score < best_texture_score:
+                    best_texture = candidate
+                    best_texture_score = candidate_score
 
         return best_texture
-
-
-TEXTURE_TREE = TextureNode.build_texture_tree(TEXTURES_BLOCK_INDEX_MAPPING, 0)

@@ -7,6 +7,7 @@
       "filename": "ochre_froglight_side.png",
       "color": "#f5e9b5",
       "entropy": 4.2287543212368846,
+      "colordiff": 2.2126446624948635,
       "luminous": true,
       "powered": false,
       "directions": [
@@ -19,6 +20,7 @@
       "filename": "ochre_froglight_top.png",
       "color": "#faf5ce",
       "entropy": 3.5605326986955426,
+      "colordiff": 1.8391652816214588,
       "luminous": true,
       "powered": false,
       "directions": [

@@ -7,6 +7,7 @@
       "filename": "stripped_crimson_stem.png",
       "color": "#89395a",
       "entropy": 4.005704682648557,
+      "colordiff": 1.2806531001222585,
       "luminous": false,
       "powered": false,
       "directions": [
@@ -19,6 +20,7 @@
       "filename": "stripped_crimson_stem_top.png",
       "color": "#793852",
       "entropy": 4.271081396277581,
+      "colordiff": 1.436115120828491,
       "luminous": false,
       "powered": false,
       "directions": [

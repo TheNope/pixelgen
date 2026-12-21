@@ -9,6 +9,7 @@
       "filename": "mangrove_log.png",
       "color": "#534229",
       "entropy": 3.7054350963805027,
+      "colordiff": 1.267383571747323,
       "luminous": false,
       "powered": false,
       "directions": [
@@ -21,6 +22,7 @@
       "filename": "mangrove_log_top.png",
       "color": "#66302a",
       "entropy": 4.371948657084515,
+      "colordiff": 1.307610408083853,
       "luminous": false,
       "powered": false,
       "directions": [

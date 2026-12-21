@@ -1,0 +1,20 @@
+{
+  "name": "deepslate_redstone_ore",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "deepslate_redstone_ore.png",
+      "color": "#68494a",
+      "entropy": 4.863069489920293,
+      "colordiff": 2.7038820114715216,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

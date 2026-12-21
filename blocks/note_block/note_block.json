@@ -1,0 +1,22 @@
+{
+  "name": "note_block",
+  "difficulty": "easy",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "note_block.png",
+      "color": "#583a28",
+      "entropy": 3.7694979692981225,
+      "colordiff": 1.6529342708877584,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "sides",
+        "bottom"
+      ]
+    }
+  ]
+}

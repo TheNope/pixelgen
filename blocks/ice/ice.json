@@ -2,6 +2,7 @@
   "name": "ice",
   "difficulty": "easy",
   "categories": [
+    "transparent",
     "melting"
   ],
   "textures": [
@@ -9,6 +10,7 @@
       "filename": "ice.png",
       "color": "#91b7fd",
       "entropy": 3.35600040847985,
+      "colordiff": 1.3456056629634423,
       "luminous": false,
       "powered": false,
       "directions": [

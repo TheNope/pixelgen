@@ -1,14 +1,13 @@
 {
   "name": "snow",
   "difficulty": "easy",
-  "categories": [
-    "melting"
-  ],
+  "categories": [],
   "textures": [
     {
       "filename": "snow.png",
       "color": "#f9fefe",
       "entropy": 3.1143788247463875,
+      "colordiff": 1.050718311488867,
       "luminous": false,
       "powered": false,
       "directions": [

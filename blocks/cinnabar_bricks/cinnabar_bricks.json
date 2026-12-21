@@ -1,0 +1,20 @@
+{
+  "name": "cinnabar_bricks",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "cinnabar_bricks.png",
+      "color": "#943735",
+      "entropy": 5.140199440371038,
+      "colordiff": 1.7733266825199083,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "carved_pumpkin",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "carved_pumpkin.png",
+      "color": "#965411",
+      "entropy": 4.218125570754383,
+      "colordiff": 2.9851099947512254,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "sides"
+      ]
+    }
+  ]
+}

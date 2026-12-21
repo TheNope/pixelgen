@@ -1,0 +1,20 @@
+{
+  "name": "orange_glazed_terracotta",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "orange_glazed_terracotta.png",
+      "color": "#9a935b",
+      "entropy": 4.7864330697922295,
+      "colordiff": 3.508112655834769,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

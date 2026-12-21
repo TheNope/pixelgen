@@ -7,6 +7,7 @@
       "filename": "sea_lantern.png",
       "color": "#acc8be",
       "entropy": 7.061177344958466,
+      "colordiff": 2.7109318152951754,
       "luminous": true,
       "powered": false,
       "directions": [

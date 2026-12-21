@@ -1,0 +1,20 @@
+{
+  "name": "mud_bricks",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "mud_bricks.png",
+      "color": "#89674f",
+      "entropy": 4.221314464906568,
+      "colordiff": 1.5609058535667568,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

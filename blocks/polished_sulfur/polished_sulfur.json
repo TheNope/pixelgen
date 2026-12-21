@@ -1,0 +1,20 @@
+{
+  "name": "polished_sulfur",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "polished_sulfur.png",
+      "color": "#bcaa5b",
+      "entropy": 4.579152337272613,
+      "colordiff": 1.7872336083502551,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

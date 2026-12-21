@@ -1,0 +1,9 @@
+{
+    "entropy": false,
+    "colordiff": true,
+    "luminous": "either",
+    "powered": "either",
+    "excluded_categories": ["transparent"],
+    "excluded_difficulties": ["unobtainable"],
+    "allowed_directions": ["sides"]
+}

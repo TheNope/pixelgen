@@ -1,0 +1,20 @@
+{
+  "name": "lime_glazed_terracotta",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "lime_glazed_terracotta.png",
+      "color": "#a2c537",
+      "entropy": 4.853054669005253,
+      "colordiff": 3.000696380726407,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

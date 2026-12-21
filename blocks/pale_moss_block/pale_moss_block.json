@@ -1,0 +1,20 @@
+{
+  "name": "pale_moss_block",
+  "difficulty": "easy",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "pale_moss_block.png",
+      "color": "#6a7068",
+      "entropy": 4.056683988956202,
+      "colordiff": 1.560905853566757,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "sides",
+        "bottom"
+      ]
+    }
+  ]
+}

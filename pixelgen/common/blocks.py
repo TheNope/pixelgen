@@ -1,10 +1,13 @@
 from dataclasses import dataclass
 from enum import Enum
+import json
 from logging import Logger
 from math import sqrt
 from pathlib import Path
 from typing import Any
 from PIL import Image, ImageColor
+
+from pixelgen import get_logger
 
 
 class Difficulty(Enum):
@@ -15,10 +18,10 @@ class Difficulty(Enum):
 
 
 class BlockCategory(Enum):
-    FLAMMABLE = 0
-    MELTING = 1
-    GRAVITY = 2
-    LUMINOUS = 3
+    TRANSPARENT = 0
+    FLAMMABLE = 1
+    MELTING = 2
+    GRAVITY = 3
     CORAL = 4
 
 
@@ -26,6 +29,18 @@ class Direction(Enum):
     TOP = 0
     BOTTOM = 1
     SIDES = 2
+
+
+class Luminous(Enum):
+    EITHER = 0
+    ON = 1
+    OFF = 2
+
+
+class Powered(Enum):
+    EITHER = 0
+    ON = 1
+    OFF = 2
 
 
 @dataclass
@@ -45,6 +60,10 @@ class RGBColor:
         raise KeyError(
             f"Index {index} out of range for class {self.__class__.__name__}"
         )
+    
+    @property
+    def brightness(self) -> float:
+        return (self.red + self.green + self.blue) / 3
 
     @staticmethod
     def from_tuple(
@@ -68,9 +87,10 @@ class Texture:
     filepath: Path
     color: RGBColor
     entropy: float
+    colordiff: float
     directions: list[Direction]
-    luminous: bool
-    powered: bool
+    luminous: Luminous
+    powered: Powered
 
     @staticmethod
     def from_dict(
@@ -82,9 +102,10 @@ class Texture:
         filename = data.get("filename", "")
         color = ImageColor.getrgb(data.get("color", "#000000"))
         entropy = data.get("entropy", 0)
+        colordiff = data.get("colordiff", 0)
         directions_list = data.get("directions", [])
-        luminous = data.get("luminous", False)
-        powered = data.get("powered", False)
+        luminous = Luminous.ON if data.get("luminous", False) else Luminous.OFF
+        powered = Powered.ON if data.get("powered", False) else Powered.OFF
 
         directions: list[Direction] = []
         for direction_item in directions_list:
@@ -95,6 +116,7 @@ class Texture:
             filepath=dir / Path(filename),
             color=RGBColor.from_tuple(color),
             entropy=entropy,
+            colordiff=colordiff,
             directions=directions,
             luminous=luminous,
             powered=powered,
@@ -106,11 +128,26 @@ class Texture:
             )
             texture.calculate_color()
             texture.calculate_entropy()
+            texture.calculate_colordiff()
 
         return texture
 
-    def calculate_score(self, color: RGBColor) -> float:
-        return self.color.calculate_score(color) * self.entropy
+    def calculate_score(
+            self,
+            consider_entropy: bool,
+            consider_colordiff: bool,
+            color: RGBColor
+        ) -> float:
+
+        entropy = 1
+        if consider_entropy:
+            entropy = self.entropy
+
+        colordiff = 1
+        if consider_colordiff:
+            colordiff = self.colordiff
+            
+        return self.color.calculate_score(color) * entropy * colordiff
 
     def to_dict(self) -> dict[str, Any]:
         return_dict: dict[str, Any] = {}
@@ -118,8 +155,9 @@ class Texture:
         return_dict["filename"] = self.filepath.name
         return_dict["color"] = self.color.to_str()
         return_dict["entropy"] = self.entropy
-        return_dict["luminous"] = self.luminous
-        return_dict["powered"] = self.powered
+        return_dict["colordiff"] = self.colordiff
+        return_dict["luminous"] = True if self.luminous == Luminous.ON else False
+        return_dict["powered"] = True if self.powered == Powered.ON else False
 
         directions: list[str] = []
         for direction_item in self.directions:
@@ -163,6 +201,14 @@ class Texture:
         with Image.open(self.filepath).convert("RGB") as image:
             self.entropy = image.entropy()
             return self.entropy
+        
+    def calculate_colordiff(self) -> float:
+        with Image.open(self.filepath).convert("RGB") as image:
+            colors = list(map(lambda color: RGBColor.from_tuple(color[1]), image.getcolors())) # type: ignore
+            sorted_colors = sorted(colors, key=lambda color: color.brightness)
+
+            self.colordiff = pow(2.718, (sorted_colors[len(sorted_colors) - 1].brightness - sorted_colors[0].brightness) / 128)
+            return self.colordiff
 
 
 @dataclass
@@ -217,3 +263,38 @@ class Block:
         return_dict["textures"] = textures
 
         return return_dict
+
+
+def load_blocks(calculate_texture_values: bool = False) -> list[Block]:
+    logger = get_logger()
+    blocks: list[Block] = []
+    block_dirs = Path.iterdir(Path("blocks"))
+
+    for block_dir in block_dirs:
+        json_filepath = Path(f"{block_dir.name}.json")
+
+        if not (block_dir / json_filepath).exists():
+            logger.warning(f"{json_filepath} not found.")
+            continue
+
+        with open(block_dir / json_filepath, "r") as json_file:
+            json_str = json_file.read()
+            json_data = json.loads(json_str)
+            block = Block.from_dict(
+                logger, block_dir, json_data, calculate_texture_values
+            )
+            blocks.append(block)
+
+    return blocks
+
+
+def update_blocks():
+    blocks = load_blocks(calculate_texture_values=True)
+    blocks_dir = Path("blocks")
+
+    for block in blocks:
+        block_dir = Path(block.name)
+        json_filepath = Path(f"{block.name}.json")
+
+        with open(blocks_dir / block_dir / json_filepath, "wt") as block_json:
+            block_json.write(json.dumps(block.to_dict(), indent=2))

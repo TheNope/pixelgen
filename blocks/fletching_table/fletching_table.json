@@ -1,0 +1,42 @@
+{
+  "name": "fletching_table",
+  "difficulty": "easy",
+  "categories": [
+    "flammable"
+  ],
+  "textures": [
+    {
+      "filename": "fletching_table_top.png",
+      "color": "#c5b485",
+      "entropy": 4.593218360712786,
+      "colordiff": 4.985851675533923,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top"
+      ]
+    },
+    {
+      "filename": "fletching_table_front.png",
+      "color": "#ad9b6f",
+      "entropy": 5.384772201051188,
+      "colordiff": 6.237249804982709,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "sides"
+      ]
+    },
+    {
+      "filename": "fletching_table_side.png",
+      "color": "#bfa781",
+      "entropy": 5.883229316747105,
+      "colordiff": 6.237249804982709,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "sides"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "deepslate_gold_ore",
+  "difficulty": "hard",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "deepslate_gold_ore.png",
+      "color": "#73664e",
+      "entropy": 4.4319518910009945,
+      "colordiff": 4.101332772310954,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}

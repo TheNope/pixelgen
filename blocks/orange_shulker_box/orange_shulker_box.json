@@ -1,0 +1,20 @@
+{
+  "name": "orange_shulker_box",
+  "difficulty": "medium",
+  "categories": [],
+  "textures": [
+    {
+      "filename": "orange_shulker_box.png",
+      "color": "#ea6a08",
+      "entropy": 4.742614831535805,
+      "colordiff": 1.31443793556572,
+      "luminous": false,
+      "powered": false,
+      "directions": [
+        "top",
+        "bottom",
+        "sides"
+      ]
+    }
+  ]
+}
